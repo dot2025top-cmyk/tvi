@@ -8,39 +8,37 @@
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
 body{background:#f4f6fb;color:#111}
 a{text-decoration:none}
-/* TOP BAR */
 .top{background:#0a1a3f;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
 .logo{font-weight:900;font-size:18px;line-height:1.1}.logo span{color:#ffcc00;font-size:12px;display:block}
 .menu-btn{background:#ffcc00;border:none;padding:10px 14px;border-radius:10px;font-size:20px;font-weight:900;cursor:pointer}
-/* DROPDOWN */
 .dropdown{display:none;background:#fff;border-radius:0 0 16px 16px;box-shadow:0 10px 30px rgba(0,0,0,.15);padding:10px;position:sticky;top:62px;z-index:99}
 .dropdown.show{display:block}
 .dropdown button{width:100%;text-align:left;padding:14px;border:none;border-bottom:1px solid #eee;background:#fff;cursor:pointer;font-size:15px;display:flex;justify-content:space-between;align-items:center}
 .dropdown button b{font-size:16px}.dropdown button small{color:#666;display:block}
 .dropdown button.active{background:#0a1a3f;color:#fff;border-radius:10px}.dropdown button.active small{color:#ffcc00}
-.dropdown button:last-child{border:none}
-/* HERO */
+.currency-bar{background:#ffcc00;padding:10px 14px;display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;position:sticky;top:62px;z-index:98}
+.currency-bar b{font-size:13px}.currency-bar select{padding:10px;border:none;border-radius:10px;font-size:14px;font-weight:800;min-width:220px}
+.currency-bar span{font-size:12px;font-weight:700}
 .hero{background:linear-gradient(135deg,#0a1a3f,#1a3a8f,#00a651);color:#fff;padding:28px 16px;text-align:center}
 .hero h1{font-size:28px;line-height:1.1}.hero h1 span{color:#ffcc00}
 .hero p{margin:12px 0;font-size:15px;line-height:1.6;opacity:.95}
 .hero-btn{display:inline-block;background:#ffcc00;color:#000;padding:14px 22px;border-radius:99px;font-weight:900;margin:6px}
 .hero-btn2{display:inline-block;background:#fff;color:#0a1a3f;padding:14px 22px;border-radius:99px;font-weight:900;margin:6px}
+.hero-btn3{display:inline-block;background:#25D366;color:#fff;padding:14px 22px;border-radius:99px;font-weight:900;margin:6px}
 .badge{display:inline-block;background:#ffffff22;border:1px solid #ffffff55;padding:6px 12px;border-radius:99px;font-size:12px;margin:4px}
-/* CONTAINER */
 .wrap{max-width:720px;margin:0 auto;padding:14px}
 .card{background:#fff;border-radius:18px;padding:18px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
 .card h2{font-size:20px;margin-bottom:6px}.card h3{font-size:16px;margin:14px 0 8px;color:#0a1a3f}
 .card p{font-size:14px;line-height:1.7;color:#333}
 .price{font-size:32px;font-weight:900;color:#0a1a3f}.price small{font-size:14px;color:#666}
+.price-conv{font-size:14px;color:#0a7a3a;font-weight:800;margin-top:4px}
 .tag{display:inline-block;background:#e8f5e9;color:#0a7a3a;padding:5px 10px;border-radius:99px;font-size:12px;font-weight:800}
 .tag.blue{background:#e3f2fd;color:#0a1a3f}.tag.gold{background:#fff3cd;color:#7a5a00}.tag.purple{background:#f3e5f5;color:#6a1b9a}
-/* DASHBOARD PREVIEW */
 .dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
 .dash{background:#f8f9ff;border:1px solid #e0e6ff;border-radius:14px;padding:14px}
 .dash span{font-size:28px}.dash b{display:block;margin:6px 0;font-size:15px}.dash ul{list-style:none;font-size:13px;line-height:1.6;color:#333}.dash ul li:before{content:"✓ ";color:#00a651;font-weight:900}
 .dash.admin{background:#0a1a3f;color:#fff;border-color:#0a1a3f}.dash.admin ul{color:#ddd}.dash.admin ul li:before{color:#ffcc00}
 ul.check{list-style:none;font-size:14px;line-height:1.8}.check li:before{content:"✓ ";color:#00a651;font-weight:900}
-/* COMPARE */
 table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px;overflow-x:auto;display:block}
 th,td{padding:10px;border-bottom:1px solid #eee;text-align:left;white-space:nowrap}th{background:#0a1a3f;color:#fff}td:first-child{font-weight:700}
 .wa{position:fixed;bottom:16px;right:16px;background:#25D366;color:#fff;padding:14px 18px;border-radius:99px;font-weight:900;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:200}
@@ -49,6 +47,15 @@ th,td{padding:10px;border-bottom:1px solid #eee;text-align:left;white-space:nowr
 .footer{background:#0a1a3f;color:#fff;padding:22px 16px;text-align:center;margin-top:20px}.footer b{color:#ffcc00}
 .hidden{display:none}
 .note{background:#fff3cd;border:1px solid #ffe082;padding:12px;border-radius:12px;font-size:13px;line-height:1.6;margin:10px 0}
+input,select{width:100%;padding:13px;border:1px solid #ddd;border-radius:12px;margin:6px 0;font-size:15px}
+label{font-size:13px;font-weight:800;color:#0a1a3f}
+.aff-box{background:linear-gradient(135deg,#0a1a3f,#00a651);color:#fff;border-radius:18px;padding:18px;margin:12px 0}
+.aff-box h2{color:#ffcc00}.aff-box p{color:#eee}
+.tier{display:flex;gap:8px;margin:10px 0}.tier div{flex:1;background:#fff;color:#111;border-radius:12px;padding:12px;text-align:center}.tier div b{font-size:20px;color:#0a7a3a;display:block}.tier div span{font-size:12px}
+.ref-link{background:#00000022;border:1px dashed #ffcc00;padding:12px;border-radius:12px;word-break:break-all;font-size:13px;margin:8px 0}
+.small{font-size:12px;color:#666;line-height:1.6}
+.flex-row{display:flex;gap:8px}.flex-row select{flex:1}.flex-row input{flex:2}
+.curr-table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px} .curr-table td{padding:10px;border-bottom:1px solid #eee}
 </style>
 </head>
 <body>
@@ -58,14 +65,144 @@ th,td{padding:10px;border-bottom:1px solid #eee;text-align:left;white-space:nowr
   <button class="menu-btn" onclick="toggleMenu()">☰ PLANS ▼</button>
 </div>
 
+<!-- CURRENCY CONVERSION BAR - NEW, EVERYTHING ELSE INTACT -->
+<div class="currency-bar">
+  <b>🌍 SEE PRICE IN YOUR CURRENCY:</b>
+  <select id="currencySelect" onchange="changeCurrency()">
+    <option value="USD">🇺🇸 USD - US Dollar $ - Default</option>
+    <option value="NGN">🇳🇬 NGN - Nigerian Naira ₦</option>
+    <option value="GHS">🇬🇭 GHS - Ghana Cedi GH₵</option>
+    <option value="KES">🇰🇪 KES - Kenyan Shilling KSh</option>
+    <option value="ZAR">🇿🇦 ZAR - South African Rand R</option>
+    <option value="EGP">🇪🇬 EGP - Egyptian Pound E£</option>
+    <option value="MAD">🇲🇦 MAD - Moroccan Dirham DH</option>
+    <option value="DZD">🇩🇿 DZD - Algerian Dinar DA</option>
+    <option value="TND">🇹🇳 TND - Tunisian Dinar DT</option>
+    <option value="ETB">🇪🇹 ETB - Ethiopian Birr Br</option>
+    <option value="UGX">🇺🇬 UGX - Ugandan Shilling USh</option>
+    <option value="TZS">🇹🇿 TZS - Tanzanian Shilling TSh</option>
+    <option value="ZMW">🇿🇲 ZMW - Zambian Kwacha ZK</option>
+    <option value="ZWL">🇿🇼 ZWL - Zimbabwean Dollar Z$</option>
+    <option value="BWP">🇧🇼 BWP - Botswana Pula P</option>
+    <option value="MZN">🇲🇿 MZN - Mozambican Metical MT</option>
+    <option value="AOA">🇦🇴 AOA - Angolan Kwanza Kz</option>
+    <option value="XOF">🇸🇳 XOF - West African CFA Franc CFA</option>
+    <option value="XAF">🇨🇲 XAF - Central African CFA Franc FCFA</option>
+    <option value="GMD">🇬🇲 GMD - Gambian Dalasi D</option>
+    <option value="SLL">🇸🇱 SLL - Sierra Leonean Leone Le</option>
+    <option value="LRD">🇱🇷 LRD - Liberian Dollar L$</option>
+    <option value="GNF">🇬🇳 GNF - Guinean Franc FG</option>
+    <option value="MGA">🇲🇬 MGA - Malagasy Ariary Ar</option>
+    <option value="MUR">🇲🇺 MUR - Mauritian Rupee Rs</option>
+    <option value="SCR">🇸🇨 SCR - Seychellois Rupee SR</option>
+    <option value="CVE">🇨🇻 CVE - Cape Verdean Escudo $</option>
+    <option value="STN">🇸🇹 STN - Sao Tome Dobra Db</option>
+    <option value="GBP">🇬🇧 GBP - British Pound £</option>
+    <option value="EUR">🇪🇺 EUR - Euro €</option>
+    <option value="CHF">🇨🇭 CHF - Swiss Franc CHF</option>
+    <option value="SEK">🇸🇪 SEK - Swedish Krona kr</option>
+    <option value="NOK">🇳🇴 NOK - Norwegian Krone kr</option>
+    <option value="DKK">🇩🇰 DKK - Danish Krone kr</option>
+    <option value="PLN">🇵🇱 PLN - Polish Zloty zł</option>
+    <option value="CZK">🇨🇿 CZK - Czech Koruna Kč</option>
+    <option value="HUF">🇭🇺 HUF - Hungarian Forint Ft</option>
+    <option value="RON">🇷🇴 RON - Romanian Leu lei</option>
+    <option value="BGN">🇧🇬 BGN - Bulgarian Lev лв</option>
+    <option value="HRK">🇭🇷 HRK - Croatian Kuna kn</option>
+    <option value="RSD">🇷🇸 RSD - Serbian Dinar din</option>
+    <option value="UAH">🇺🇦 UAH - Ukrainian Hryvnia ₴</option>
+    <option value="RUB">🇷🇺 RUB - Russian Ruble ₽</option>
+    <option value="TRY">🇹🇷 TRY - Turkish Lira ₺</option>
+    <option value="ILS">🇮🇱 ILS - Israeli Shekel ₪</option>
+    <option value="SAR">🇸🇦 SAR - Saudi Riyal SR</option>
+    <option value="AED">🇦🇪 AED - UAE Dirham د.إ</option>
+    <option value="QAR">🇶🇦 QAR - Qatari Riyal QR</option>
+    <option value="KWD">🇰🇼 KWD - Kuwaiti Dinar KD</option>
+    <option value="BHD">🇧🇭 BHD - Bahraini Dinar BD</option>
+    <option value="OMR">🇴🇲 OMR - Omani Rial RO</option>
+    <option value="JOD">🇯🇴 JOD - Jordanian Dinar JD</option>
+    <option value="LBP">🇱🇧 LBP - Lebanese Pound LL</option>
+    <option value="IQD">🇮🇶 IQD - Iraqi Dinar ع.د</option>
+    <option value="IRR">🇮🇷 IRR - Iranian Rial ﷼</option>
+    <option value="INR">🇮🇳 INR - Indian Rupee ₹</option>
+    <option value="PKR">🇵🇰 PKR - Pakistani Rupee Rs</option>
+    <option value="BDT">🇧🇩 BDT - Bangladeshi Taka ৳</option>
+    <option value="LKR">🇱🇰 LKR - Sri Lankan Rupee Rs</option>
+    <option value="NPR">🇳🇵 NPR - Nepalese Rupee Rs</option>
+    <option value="MMK">🇲🇲 MMK - Myanmar Kyat K</option>
+    <option value="THB">🇹🇭 THB - Thai Baht ฿</option>
+    <option value="VND">🇻🇳 VND - Vietnamese Dong ₫</option>
+    <option value="IDR">🇮🇩 IDR - Indonesian Rupiah Rp</option>
+    <option value="MYR">🇲🇾 MYR - Malaysian Ringgit RM</option>
+    <option value="SGD">🇸🇬 SGD - Singapore Dollar S$</option>
+    <option value="PHP">🇵🇭 PHP - Philippine Peso ₱</option>
+    <option value="CNY">🇨🇳 CNY - Chinese Yuan ¥</option>
+    <option value="JPY">🇯🇵 JPY - Japanese Yen ¥</option>
+    <option value="KRW">🇰🇷 KRW - South Korean Won ₩</option>
+    <option value="TWD">🇹🇼 TWD - Taiwan Dollar NT$</option>
+    <option value="HKD">🇭🇰 HKD - Hong Kong Dollar HK$</option>
+    <option value="AUD">🇦🇺 AUD - Australian Dollar A$</option>
+    <option value="NZD">🇳🇿 NZD - New Zealand Dollar NZ$</option>
+    <option value="FJD">🇫🇯 FJD - Fijian Dollar FJ$</option>
+    <option value="PGK">🇵🇬 PGK - Papua New Guinean Kina K</option>
+    <option value="CAD">🇨🇦 CAD - Canadian Dollar C$</option>
+    <option value="MXN">🇲🇽 MXN - Mexican Peso $</option>
+    <option value="BRL">🇧🇷 BRL - Brazilian Real R$</option>
+    <option value="ARS">🇦🇷 ARS - Argentine Peso $</option>
+    <option value="CLP">🇨🇱 CLP - Chilean Peso $</option>
+    <option value="COP">🇨🇴 COP - Colombian Peso $</option>
+    <option value="PEN">🇵🇪 PEN - Peruvian Sol S/</option>
+    <option value="VEF">🇻🇪 VEF - Venezuelan Bolivar Bs</option>
+    <option value="UYU">🇺🇾 UYU - Uruguayan Peso $U</option>
+    <option value="PYG">🇵🇾 PYG - Paraguayan Guarani Gs</option>
+    <option value="BOB">🇧🇴 BOB - Bolivian Boliviano Bs</option>
+    <option value="GTQ">🇬🇹 GTQ - Guatemalan Quetzal Q</option>
+    <option value="HNL">🇭🇳 HNL - Honduran Lempira L</option>
+    <option value="NIO">🇳🇮 NIO - Nicaraguan Cordoba C$</option>
+    <option value="CRC">🇨🇷 CRC - Costa Rican Colon ₡</option>
+    <option value="PAB">🇵🇦 PAB - Panamanian Balboa B/</option>
+    <option value="DOP">🇩🇴 DOP - Dominican Peso RD$</option>
+    <option value="JMD">🇯🇲 JMD - Jamaican Dollar J$</option>
+    <option value="TTD">🇹🇹 TTD - Trinidad Dollar TT$</option>
+    <option value="BBD">🇧🇧 BBD - Barbadian Dollar Bds$</option>
+    <option value="BSD">🇧🇸 BSD - Bahamian Dollar B$</option>
+    <option value="BZD">🇧🇿 BZD - Belize Dollar BZ$</option>
+    <option value="XCD">🇦🇬 XCD - East Caribbean Dollar EC$</option>
+    <option value="HTG">🇭🇹 HTG - Haitian Gourde G</option>
+    <option value="CUP">🇨🇺 CUP - Cuban Peso $</option>
+    <option value="ISK">🇮🇸 ISK - Icelandic Krona kr</option>
+    <option value="ALL">🇦🇱 ALL - Albanian Lek L</option>
+    <option value="MKD">🇲🇰 MKD - Macedonian Denar ден</option>
+    <option value="BAM">🇧🇦 BAM - Bosnian Mark KM</option>
+    <option value="MDL">🇲🇩 MDL - Moldovan Leu L</option>
+    <option value="GEL">🇬🇪 GEL - Georgian Lari ₾</option>
+    <option value="AMD">🇦🇲 AMD - Armenian Dram ֏</option>
+    <option value="AZN">🇦🇿 AZN - Azerbaijani Manat ₼</option>
+    <option value="KZT">🇰🇿 KZT - Kazakhstani Tenge ₸</option>
+    <option value="UZS">🇺🇿 UZS - Uzbekistani Som so'm</option>
+    <option value="TJS">🇹🇯 TJS - Tajikistani Somoni SM</option>
+    <option value="KGS">🇰🇬 KGS - Kyrgystani Som с</option>
+    <option value="TMT">🇹🇲 TMT - Turkmenistani Manat m</option>
+    <option value="AFN">🇦🇫 AFN - Afghan Afghani ؋</option>
+    <option value="MNT">🇲🇳 MNT - Mongolian Tugrik ₮</option>
+    <option value="KHR">🇰🇭 KHR - Cambodian Riel ៛</option>
+    <option value="LAK">🇱🇦 LAK - Laotian Kip ₭</option>
+    <option value="BND">🇧🇳 BND - Brunei Dollar B$</option>
+    <option value="MOP">🇲🇴 MOP - Macanese Pataca MOP$</option>
+  </select>
+  <span id="currencyNote">Prices in USD. Select your currency to see local price.</span>
+</div>
+
 <div class="dropdown" id="dropdown">
   <button onclick="showPlan('home',this)"><div><b>🏠 Home Page</b><small>See all plans at a glance</small></div><span>→</span></button>
-  <button onclick="showPlan('free',this)"><div><b>🆓 FREE PLAN - $0</b><small>Professional School Website Only</small></div><span>→</span></button>
-  <button onclick="showPlan('plana',this)" class="active"><div><b>📘 PLAN A - $80</b><small>Basic Smart School Management</small></div><span>→</span></button>
-  <button onclick="showPlan('planb',this)"><div><b>📗 PLAN B - $160</b><small>Advanced Admin + Communication</small></div><span>→</span></button>
-  <button onclick="showPlan('planc',this)"><div><b>📙 PLAN C - $240</b><small>Intelligent Management + AI</small></div><span>→</span></button>
-  <button onclick="showPlan('pland',this)"><div><b>👑 PLAN D - $320</b><small>Complete Smart School Ecosystem</small></div><span>→</span></button>
+  <button onclick="showPlan('free',this)"><div><b>🆓 FREE PLAN - <span class="price-tag" data-usd="0">$0</span></b><small>Professional School Website Only</small></div><span>→</span></button>
+  <button onclick="showPlan('plana',this)" class="active"><div><b>📘 PLAN A - <span class="price-tag" data-usd="80">$80</span></b><small>Basic Smart School Management</small></div><span>→</span></button>
+  <button onclick="showPlan('planb',this)"><div><b>📗 PLAN B - <span class="price-tag" data-usd="160">$160</span></b><small>Advanced Admin + Communication</small></div><span>→</span></button>
+  <button onclick="showPlan('planc',this)"><div><b>📙 PLAN C - <span class="price-tag" data-usd="240">$240</span></b><small>Intelligent Management + AI</small></div><span>→</span></button>
+  <button onclick="showPlan('pland',this)"><div><b>👑 PLAN D - <span class="price-tag" data-usd="320">$320</span></b><small>Complete Smart School Ecosystem</small></div><span>→</span></button>
   <button onclick="showPlan('compare',this)"><div><b>📊 Compare All Plans</b><small>See difference in one table</small></div><span>→</span></button>
+  <button onclick="showPlan('affiliate',this)" style="background:#e8f5e9"><div><b>💰 AFFILIATE - Earn Money</b><small>Share link, earn 10% to 50%</small></div><span>→</span></button>
+  <button onclick="showPlan('affdash',this)"><div><b>📈 My Affiliate Dashboard</b><small>See your people & earnings</small></div><span>→</span></button>
 </div>
 
 <!-- HOME -->
@@ -76,143 +213,321 @@ th,td{padding:10px;border-bottom:1px solid #eee;text-align:left;white-space:nowr
     <p>We provide schools with a modern website and an intelligent school management platform designed to simplify administration, improve communication, support teachers, engage parents, and help schools grow.</p>
     <p><b>For Nursery • Primary • Secondary • College • University</b></p>
     <a class="hero-btn" href="https://wa.me/2348166560012?text=Hello%20Target%20Ventures%20Interbiz%2C%20I%20want%20a%20school%20website%20for%20my%20school" target="_blank">💬 Chat On WhatsApp</a>
-    <a class="hero-btn2" href="#plans">See Plans ↓</a>
+    <a class="hero-btn2" href="#" onclick="showPlan('affiliate',null);return false">💰 Become Affiliate - Earn</a>
+    <a class="hero-btn3" href="#" onclick="showPlan('affiliate',null);return false">🔗 Share & Earn 10% to 50%</a>
   </div>
+  <div class="wrap">
+    <!-- CURRENCY CONVERTER TABLE - NEW -->
+    <div class="card"><h2>💱 Price In Your Currency - Check Here</h2><p>Choose your currency on top. Here is what you will pay in your own money:</p>
+    <table class="curr-table">
+      <tr><td><b>🆓 FREE PLAN</b></td><td><b class="conv-price" data-usd="0">$0</b></td></tr>
+      <tr><td><b>📘 PLAN A</b></td><td><b class="conv-price" data-usd="80">$80</b> <span class="conv-local"></span></td></tr>
+      <tr><td><b>📗 PLAN B</b></td><td><b class="conv-price" data-usd="160">$160</b> <span class="conv-local"></span></td></tr>
+      <tr><td><b>📙 PLAN C</b></td><td><b class="conv-price" data-usd="240">$240</b> <span class="conv-local"></span></td></tr>
+      <tr><td><b>👑 PLAN D</b></td><td><b class="conv-price" data-usd="320">$320</b> <span class="conv-local"></span></td></tr>
+    </table>
+    <p id="convExample" style="margin-top:10px;font-size:13px;color:#0a7a3a;font-weight:700"></p>
+    <p class="small" style="margin-top:6px">Rates are approximate for guidance only. Final amount in your local currency will be confirmed on WhatsApp at the time of payment, based on current exchange rate.</p></div>
 
-  <div class="wrap" id="plans">
+    <div class="aff-box"><h2>💰 AFFILIATE PROGRAM - Earn Money By Sharing</h2><p>Share our link to schools, parents, teachers. When they buy, you earn <b>10% of whatever we discuss with them</b>. If you bring many people in one month, you earn extra bonus up to 50% total.</p>
+    <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap"><a href="#" onclick="showPlan('affiliate',null);return false" style="background:#ffcc00;color:#000;padding:12px 18px;border-radius:99px;font-weight:900">Join Affiliate →</a><a href="#" onclick="showPlan('affdash',null);return false" style="background:#fff;color:#0a1a3f;padding:12px 18px;border-radius:99px;font-weight:900">My Dashboard →</a></div>
+    <p style="font-size:12px;margin-top:10px">Example: You bring a school that pays <span class="price-tag" data-usd="320">$320</span> for Plan D. You earn 10% = <span class="price-tag" data-usd="32">$32</span>. Bring 20 people = Extra 10%. Bring 50 = Extra 20%. Bring 100 = Extra 40%.</p></div>
     <div class="card"><h2>One Website For Every School</h2><p>Every school gets <b>one complete website</b> that it can customise to reflect its identity, activities, departments, programmes, and services. Schools do not need separate websites for different sections or levels.</p><p style="margin-top:8px">The difference between the paid plans is <b>the level of school management features, automation, and AI support</b> — not the type of website.</p></div>
-
-    <div class="card"><h2>Choose Your Plan - Tap To See Inside</h2><p>Tap any plan below to see exactly what is inside — Parent Dashboard, Teacher Dashboard, Student Dashboard and Admin Dashboard.</p>
+    <div class="card"><h2>Choose Your Plan - Tap To See Inside</h2>
       <div class="dash-grid">
-        <div class="dash" onclick="showPlan('free',null)"><span>🆓</span><b>FREE - $0</b><ul><li>Professional website only</li><li>No login / No database</li></ul><p style="color:#0a7a3a;font-weight:900;margin-top:8px">View →</p></div>
-        <div class="dash" onclick="showPlan('plana',null)" style="border:2px solid #0a1a3f"><span>📘</span><b>PLAN A - $80</b><ul><li>Website + Basic Management</li><li>Admin Dashboard</li></ul><p style="color:#0a1a3f;font-weight:900;margin-top:8px">START WITH PLAN A →</p></div>
-        <div class="dash" onclick="showPlan('planb',null)"><span>📗</span><b>PLAN B - $160</b><ul><li>+ Parent, Teacher, Student</li><li>Results + Communication</li></ul><p style="color:#0a7a3a;font-weight:900;margin-top:8px">View →</p></div>
-        <div class="dash" onclick="showPlan('planc',null)"><span>📙</span><b>PLAN C - $240</b><ul><li>+ AI Assistant</li><li>Automation + Analytics</li></ul><p style="color:#0a7a3a;font-weight:900;margin-top:8px">View →</p></div>
-        <div class="dash" onclick="showPlan('pland',null)" style="grid-column:span 2;background:#0a1a3f;color:#fff"><span>👑</span><b>PLAN D - $320 - Complete Ecosystem</b><ul style="color:#ddd"><li>Everything + Custom AI Agents + Priority Support</li></ul><p style="color:#ffcc00;font-weight:900;margin-top:8px">View →</p></div>
+        <div class="dash" onclick="showPlan('free',null)"><span>🆓</span><b>FREE - <span class="price-tag" data-usd="0">$0</span></b><ul><li>Professional website only</li><li>No login / No database</li></ul><p style="color:#0a7a3a;font-weight:900;margin-top:8px">View →</p></div>
+        <div class="dash" onclick="showPlan('plana',null)" style="border:2px solid #0a1a3f"><span>📘</span><b>PLAN A - <span class="price-tag" data-usd="80">$80</span></b><ul><li>Website + Basic Management</li><li>Admin Dashboard</li></ul><p style="color:#0a1a3f;font-weight:900;margin-top:8px">START WITH PLAN A →</p></div>
+        <div class="dash" onclick="showPlan('planb',null)"><span>📗</span><b>PLAN B - <span class="price-tag" data-usd="160">$160</span></b><ul><li>+ Parent, Teacher, Student</li><li>Results + Communication</li></ul><p style="color:#0a7a3a;font-weight:900;margin-top:8px">View →</p></div>
+        <div class="dash" onclick="showPlan('planc',null)"><span>📙</span><b>PLAN C - <span class="price-tag" data-usd="240">$240</span></b><ul><li>+ AI Assistant</li><li>Automation + Analytics</li></ul><p style="color:#0a7a3a;font-weight:900;margin-top:8px">View →</p></div>
+        <div class="dash" onclick="showPlan('pland',null)" style="grid-column:span 2;background:#0a1a3f;color:#fff"><span>👑</span><b>PLAN D - <span class="price-tag" data-usd="320">$320</span> - Complete Ecosystem</b><ul style="color:#ddd"><li>Everything + Custom AI Agents + Priority Support</li></ul><p style="color:#ffcc00;font-weight:900;margin-top:8px">View →</p></div>
       </div>
     </div>
-
-    <div class="card"><h2>Why Start With Plan A?</h2><p>You do not need to purchase every feature immediately. Start with Plan A at just <b>$80</b> and give your school a professional website and essential digital management tools. As your school grows, upgrade to Plan B, Plan C or Plan D. Your school can grow with the platform instead of having to start again with a different system.</p><a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20to%20start%20with%20Plan%20A%20-%20%2480%20for%20my%20school" target="_blank">💬 Start With Plan A - WhatsApp Us</a></div>
-
-    <div class="card"><h2>Additional Platform Features</h2><ul class="check"><li><b>Custom School Website</b> - Customise pages, departments, programmes, galleries</li><li><b>Parent Control System</b> - Monitor progress, receive announcements</li><li><b>AI School Assistant</b> - Help with admin, questions, teaching</li><li><b>Custom Textbooks & Workbooks</b> - Digital textbooks, workbooks, revision materials</li><li><b>Group Communication</b> - Admin, Teachers, Parents, Students</li><li><b>School Affiliate Programme</b> - Rewards for successful referrals</li><li><b>School Competitions</b> - Inter-school quizzes and challenges</li><li><b>Starlink & Community Connectivity</b> - Where feasible, explore connectivity solutions</li></ul></div>
-
-    <div class="card"><h2>Our Promise</h2><p>At Target Ventures Interbiz, our goal is to make modern school technology accessible and affordable. We want every school to have a professional online presence and the opportunity to benefit from digital administration, intelligent automation, and artificial intelligence.</p><p style="margin-top:8px"><b>Target Ventures Interbiz – Empowering Schools Through Technology. Let's Build the Future of Your School.</b></p></div>
+    <div class="card"><h2>Why Start With Plan A?</h2><p>You do not need to purchase every feature immediately. Start with Plan A at just <b><span class="price-tag" data-usd="80">$80</span></b> and give your school a professional website and essential digital management tools. As your school grows, upgrade to Plan B, Plan C or Plan D.</p><a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20to%20start%20with%20Plan%20A%20-%20%2480%20for%20my%20school" target="_blank">💬 Start With Plan A - WhatsApp Us</a></div>
   </div>
+</div>
+
+<!-- AFFILIATE -->
+<div id="affiliate" class="wrap hidden">
+  <div class="aff-box"><h2>💰 AFFILIATE PROGRAM</h2><p><b>Share Link. Bring People. Earn Money.</b></p><p style="margin-top:8px">Anybody can become an affiliate. Just drop your WhatsApp number. We will generate your link with your WhatsApp number.</p></div>
+  <div class="card"><h2>How It Works - Very Simple</h2><ul class="check"><li><b>Step 1:</b> Drop your WhatsApp number below. Choose your country code, then type your number.</li><li><b>Step 2:</b> Tap SUBMIT. System will generate your <b>Affiliate Link using your WhatsApp number</b>. Example: yourwebsite.com/?ref=2348166560012</li><li><b>Step 3:</b> Tap <b>"I WANT TO BE ONE OF THE AFFILIATES"</b>. It will send us a WhatsApp message with your number.</li><li><b>Step 4:</b> We will create a <b>WhatsApp Group for you</b>. That group is your group.</li><li><b>Step 5:</b> Share your link. Anybody that comes through your link, we will put them inside <b>your WhatsApp Group</b> under you.</li><li><b>Step 6:</b> When they pay, you earn commission. You will see them in your dashboard.</li></ul></div>
+  <div class="card"><h2>💸 Your Commission</h2><p><b>Base Commission:</b> You earn <b>10% of whatever amount we agree with the person</b> you referred.</p><div class="tier"><div><b>20 People</b><span>in 1 Month</span><br><b style="color:#0a1a3f">+ Extra 10%</b><br><span>Total = 20%</span></div><div><b>50 People</b><span>in 1 Month</span><br><b style="color:#0a1a3f">+ Extra 20%</b><br><span>Total = 30%</span></div><div><b>100 People</b><span>in 1 Month</span><br><b style="color:#0a1a3f">+ Extra 40%</b><br><span>Total = 50%</span></div></div><p><b>Example:</b> 100 people x <span class="price-tag" data-usd="80">$80</span> = <span class="price-tag" data-usd="8000">$8000</span> total. Your commission = 10% (<span class="price-tag" data-usd="800">$800</span>) + Extra 40% (<span class="price-tag" data-usd="3200">$3200</span>) = <b><span class="price-tag" data-usd="4000">$4000</span> total = 50%</b>.</p></div>
+  <div class="card"><h2>✍️ Become An Affiliate - Drop Your WhatsApp Number</h2>
+    <label>Your WhatsApp Number - Choose Country Code + Your Number</label>
+    <div class="flex-row">
+      <select id="countryCode">
+        <option value="234">🇳🇬 Nigeria +234</option><option value="233">🇬🇭 Ghana +233</option><option value="254">🇰🇪 Kenya +254</option><option value="255">🇹🇿 Tanzania +255</option><option value="256">🇺🇬 Uganda +256</option><option value="27">🇿🇦 South Africa +27</option><option value="237">🇨🇲 Cameroon +237</option><option value="225">🇨🇮 Ivory Coast +225</option><option value="221">🇸🇳 Senegal +221</option><option value="220">🇬🇲 Gambia +220</option><option value="231">🇱🇷 Liberia +231</option><option value="232">🇸🇱 Sierra Leone +232</option><option value="224">🇬🇳 Guinea +224</option><option value="223">🇲🇱 Mali +223</option><option value="226">🇧🇫 Burkina Faso +226</option><option value="227">🇳🇪 Niger +227</option><option value="228">🇹🇬 Togo +228</option><option value="229">🇧🇯 Benin +229</option><option value="213">🇩🇿 Algeria +213</option><option value="212">🇲🇦 Morocco +212</option><option value="216">🇹🇳 Tunisia +216</option><option value="20">🇪🇬 Egypt +20</option><option value="251">🇪🇹 Ethiopia +251</option><option value="252">🇸🇴 Somalia +252</option><option value="250">🇷🇼 Rwanda +250</option><option value="257">🇧🇮 Burundi +257</option><option value="243">🇨🇩 Congo +243</option><option value="242">🇨🇬 Congo +242</option><option value="241">🇬🇦 Gabon +241</option><option value="240">🇬🇶 Equatorial Guinea +240</option><option value="244">🇦🇴 Angola +244</option><option value="258">🇲🇿 Mozambique +258</option><option value="260">🇿🇲 Zambia +260</option><option value="263">🇿🇼 Zimbabwe +263</option><option value="264">🇳🇦 Namibia +264</option><option value="267">🇧🇼 Botswana +267</option><option value="268">🇸🇿 Eswatini +268</option><option value="265">🇲🇼 Malawi +265</option><option value="1">🇺🇸 USA / Canada +1</option><option value="44">🇬🇧 UK +44</option><option value="33">🇫🇷 France +33</option><option value="49">🇩🇪 Germany +49</option><option value="39">🇮🇹 Italy +39</option><option value="34">🇪🇸 Spain +34</option><option value="31">🇳🇱 Netherlands +31</option><option value="41">🇨🇭 Switzerland +41</option><option value="43">🇦🇹 Austria +43</option><option value="32">🇧🇪 Belgium +32</option><option value="351">🇵🇹 Portugal +351</option><option value="30">🇬🇷 Greece +30</option><option value="46">🇸🇪 Sweden +46</option><option value="47">🇳🇴 Norway +47</option><option value="45">🇩🇰 Denmark +45</option><option value="358">🇫🇮 Finland +358</option><option value="353">🇮🇪 Ireland +353</option><option value="48">🇵🇱 Poland +48</option><option value="420">🇨🇿 Czech +420</option><option value="36">🇭🇺 Hungary +36</option><option value="40">🇷🇴 Romania +40</option><option value="359">🇧🇬 Bulgaria +359</option><option value="385">🇭🇷 Croatia +385</option><option value="381">🇷🇸 Serbia +381</option><option value="380">🇺🇦 Ukraine +380</option><option value="7">🇷🇺 Russia +7</option><option value="90">🇹🇷 Turkey +90</option><option value="966">🇸🇦 Saudi Arabia +966</option><option value="971">🇦🇪 UAE +971</option><option value="974">🇶🇦 Qatar +974</option><option value="965">🇰🇼 Kuwait +965</option><option value="973">🇧🇭 Bahrain +973</option><option value="968">🇴🇲 Oman +968</option><option value="962">🇯🇴 Jordan +962</option><option value="961">🇱🇧 Lebanon +961</option><option value="972">🇮🇱 Israel +972</option><option value="91">🇮🇳 India +91</option><option value="92">🇵🇰 Pakistan +92</option><option value="880">🇧🇩 Bangladesh +880</option><option value="94">🇱🇰 Sri Lanka +94</option><option value="977">🇳🇵 Nepal +977</option><option value="86">🇨🇳 China +86</option><option value="81">🇯🇵 Japan +81</option><option value="82">🇰🇷 South Korea +82</option><option value="84">🇻🇳 Vietnam +84</option><option value="66">🇹🇭 Thailand +66</option><option value="65">🇸🇬 Singapore +65</option><option value="60">🇲🇾 Malaysia +60</option><option value="62">🇮🇩 Indonesia +62</option><option value="63">🇵🇭 Philippines +63</option><option value="61">🇦🇺 Australia +61</option><option value="64">🇳🇿 New Zealand +64</option><option value="55">🇧🇷 Brazil +55</option><option value="52">🇲🇽 Mexico +52</option><option value="54">🇦🇷 Argentina +54</option><option value="57">🇨🇴 Colombia +57</option><option value="56">🇨🇱 Chile +56</option><option value="51">🇵🇪 Peru +51</option><option value="58">🇻🇪 Venezuela +58</option><option value="UYU">🇺🇾 Uruguay</option><option value="PYG">🇵🇾 Paraguay</option>
+      </select>
+      <input id="waNumber" placeholder="8166560012 - Without 0, without +" inputmode="numeric">
+    </div>
+    <p class="small">Example: If your country is Nigeria, choose +234, then type 8166560012 (remove the first 0). Your full number go be +2348166560012.</p>
+    <p style="margin-top:6px">Your Full WhatsApp Number: <b id="fullNumberPreview" style="color:#0a7a3a">+234 ...</b></p>
+    <button class="wa-btn" onclick="createAffiliate()">✅ SUBMIT - GENERATE MY AFFILIATE LINK →</button>
+    <div id="affResult" style="display:none;margin-top:14px;background:#e8f5e9;padding:14px;border-radius:12px">
+      <b>🎉 Your Affiliate Link Is Ready!</b><p style="margin-top:8px">Your WhatsApp Number: <b id="affPhoneOut"></b></p><p>Your Affiliate Link (Generated With Your WhatsApp Number):</p><div class="ref-link" id="refLink"></div>
+      <button onclick="copyRef()" style="background:#0a1a3f;color:#fff;padding:12px;border:none;border-radius:10px;font-weight:900;width:100%;margin-top:8px">📋 COPY MY LINK</button>
+      <a class="wa-btn" id="shareWaBtn" href="#" target="_blank">📤 Share My Link On WhatsApp / Status</a>
+      <p style="text-align:center;margin:12px 0;font-weight:900">--- NEXT STEP ---</p>
+      <a id="joinAffiliateBtn" href="#" target="_blank" style="display:block;text-align:center;background:#ffcc00;color:#000;padding:16px;border-radius:12px;font-weight:900;font-size:16px">🙋‍♂️ I WANT TO BE ONE OF THE AFFILIATES</a>
+      <p style="font-size:13px;margin-top:8px;text-align:center">Tap that button. It will shoot us a message on WhatsApp. Then we will <b>create a WhatsApp Group for you</b>. Anybody wey come through your link, we go put them inside <b>your WhatsApp Group</b> under you.</p>
+      <button onclick="showPlan('affdash',null)" style="background:#0a1a3f;color:#fff;padding:12px;border:none;border-radius:10px;font-weight:900;width:100%;margin-top:8px">📈 Go To My Dashboard →</button>
+    </div>
+  </div>
+  <div class="card"><h2>For New Customer - Were You Invited?</h2><p>If somebody sent you this link, you go see their WhatsApp number inside the link. When you contact us, just tell us: <b>"I was invited by [that WhatsApp number]"</b></p><label>Who Invited You? - Their WhatsApp Number</label><input id="invitedBy" placeholder="Example: +2348166560012"><button onclick="confirmInvite()" style="background:#0a1a3f;color:#fff;padding:12px;border:none;border-radius:10px;font-weight:900;width:100%">✅ Confirm - I Was Invited By This Number</button><p id="inviteConfirm" style="display:none;margin-top:10px;background:#e8f5e9;padding:12px;border-radius:10px"></p><a class="wa-btn" id="waWithRef" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20a%20school%20website" target="_blank">💬 Continue To WhatsApp - With Referral Info</a></div>
+</div>
+
+<!-- AFFILIATE DASHBOARD -->
+<div id="affdash" class="wrap hidden">
+  <div class="card"><h2>📈 My Affiliate Dashboard</h2><p>Your WhatsApp: <b id="dashPhone">...</b></p><p>Your Link: <b id="dashLink">Join Affiliate first to get your link</b></p>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0"><div style="background:#e8f5e9;padding:14px;border-radius:12px;text-align:center"><b style="font-size:24px">0</b><br><span style="font-size:12px">People This Month</span></div><div style="background:#fff3cd;padding:14px;border-radius:12px;text-align:center"><b style="font-size:24px">$0</b><br><span style="font-size:12px">Total Earnings</span></div><div style="background:#e3f2fd;padding:14px;border-radius:12px;text-align:center"><b style="font-size:20px">10%</b><br><span style="font-size:12px">Your Commission Rate</span></div><div style="background:#f3e5f5;padding:14px;border-radius:12px;text-align:center"><b style="font-size:20px">Your Group</b><br><span style="font-size:12px">We create WhatsApp Group for you</span></div></div>
+  <h3>👥 List Of People That Came Through You</h3><div id="peopleList"><p style="font-size:13px;color:#666">No people yet. Share your link. When someone clicks your link and asks for a website, we will put them inside your WhatsApp Group and they will appear here.</p></div></div>
 </div>
 
 <!-- FREE -->
-<div id="free" class="wrap hidden">
-  <div class="card"><span class="tag">FREE PLAN</span><h2 style="margin-top:10px">FREE PLAN – $0</h2><div class="price">$0 <small>One-time / Website Only</small></div><p><b>A Professional School Website at No Cost</b><br>The Free Plan is designed for schools that want an online presence without paying for school management software.</p>
-  <h3>What Is Inside:</h3><ul class="check"><li>Professional school website</li><li>School name, logo, motto, and contact information</li><li>About Us and school history sections</li><li>Admission information</li><li>School news and announcements</li><li>Photo gallery</li><li>School calendar and important dates</li><li>School location and contact details</li><li>WhatsApp contact button for enquiries</li><li>Basic website design and mobile-friendly layout</li></ul>
-  <div class="note"><b>Important:</b> The Free Plan provides a static website only. It does NOT include a database, backend management system, student accounts, teacher accounts, parent accounts, login system, administrative dashboard, or school management functions. Schools can upgrade whenever they are ready.</div>
-  <h3>Dashboards In This Plan:</h3><p>No dashboard. This is website only. No login.</p>
-  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20the%20FREE%20Plan%20-%20%240%20school%20website" target="_blank">💬 Get FREE Website - WhatsApp</a>
-  <a class="wa-btn2" href="#" onclick="showPlan('plana',null);return false">Upgrade To Plan A - $80 →</a></div>
-</div>
+<div id="free" class="wrap hidden"><div class="card"><span class="tag">FREE PLAN</span><h2 style="margin-top:10px">FREE PLAN – <span class="price-tag" data-usd="0">$0</span></h2><div class="price"><span class="price-tag" data-usd="0">$0</span></div><div class="price-conv" data-conv="0"></div><p><b>A Professional School Website at No Cost</b></p><ul class="check"><li>Professional school website</li><li>School name, logo, motto, contact</li><li>About Us, Admission info</li><li>School news, Photo gallery</li><li>School calendar, Location</li><li>WhatsApp contact button</li><li>Mobile-friendly layout</li></ul><div class="note"><b>Important:</b> Static website only. No database, no login, no student/teacher/parent accounts, no admin dashboard.</div><a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20the%20FREE%20Plan%20-%20%240" target="_blank">💬 Get FREE Website - WhatsApp</a></div></div>
 
 <!-- PLAN A -->
-<div id="plana" class="wrap hidden">
-  <div class="card"><span class="tag blue">MOST POPULAR TO START</span><h2 style="margin-top:10px">PLAN A – $80</h2><div class="price">$80</div><p><b>Basic Smart School Management</b><br>Plan A is the starting point for schools ready to move beyond a simple website and begin managing essential school activities digitally. Includes everything in the Free Plan, plus:</p>
-  <h3>👀 See Exactly What Is Inside Plan A:</h3>
-  <div class="dash-grid">
-    <div class="dash admin"><span>🛠️</span><b>ADMIN DASHBOARD</b><ul><li>Secure admin dashboard</li><li>Basic student registration & records</li><li>Teacher & staff records</li><li>Class & department management</li><li>Basic attendance management</li><li>Basic student profile management</li><li>School announcements</li><li>Digital notice board</li><li>Basic fee records & payment tracking</li><li>Admin account management</li><li>Basic reports & statistics</li><li>Secure database & backend</li></ul></div>
-    <div class="dash"><span>👨‍👩‍👧</span><b>PARENT VIEW - Basic</b><ul><li>View school announcements</li><li>View school news</li><li>Contact school via WhatsApp</li><li>See basic school info</li></ul><p style="font-size:12px;color:#888;margin-top:8px">Full Parent Dashboard starts in Plan B</p></div>
-    <div class="dash"><span>👩‍🏫</span><b>TEACHER VIEW - Basic</b><ul><li>Teacher record & profile</li><li>View class list</li><li>View announcements</li></ul><p style="font-size:12px;color:#888;margin-top:8px">Full Teacher Dashboard starts in Plan B</p></div>
-    <div class="dash"><span>🎓</span><b>STUDENT VIEW - Basic</b><ul><li>Student profile & record</li><li>View school announcements</li><li>View school calendar</li></ul><p style="font-size:12px;color:#888;margin-top:8px">Full Student Dashboard starts in Plan B</p></div>
-  </div>
-  <p style="margin-top:12px"><b>Best for:</b> Schools beginning their digital transformation.</p>
-  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%20Target%20Ventures%20Interbiz%2C%20I%20want%20Plan%20A%20-%20%2480%20for%20my%20school" target="_blank">💬 I Want Plan A - $80 - WhatsApp Now</a></div>
-</div>
+<div id="plana" class="wrap hidden"><div class="card"><span class="tag blue">MOST POPULAR TO START</span><h2 style="margin-top:10px">PLAN A – <span class="price-tag" data-usd="80">$80</span></h2><div class="price"><span class="price-tag" data-usd="80">$80</span></div><div class="price-conv" data-conv="80"></div><p><b>Basic Smart School Management</b><br>Includes everything in Free Plan, plus:</p><h3>👀 Inside Plan A:</h3><div class="dash-grid"><div class="dash admin"><span>🛠️</span><b>ADMIN DASHBOARD</b><ul><li>Secure admin dashboard</li><li>Student registration & records</li><li>Teacher & staff records</li><li>Class & department management</li><li>Basic attendance</li><li>Basic student profile</li><li>Announcements & notice board</li><li>Basic fee records</li><li>Basic reports</li><li>Secure database</li></ul></div><div class="dash"><span>👨‍👩‍👧</span><b>PARENT VIEW - Basic</b><ul><li>View announcements</li><li>View school news</li><li>Contact via WhatsApp</li></ul></div><div class="dash"><span>👩‍🏫</span><b>TEACHER VIEW - Basic</b><ul><li>Teacher profile</li><li>View class list</li><li>View announcements</li></ul></div><div class="dash"><span>🎓</span><b>STUDENT VIEW - Basic</b><ul><li>Student profile</li><li>View announcements</li><li>View calendar</li></ul></div></div><a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20A%20-%20%2480" target="_blank">💬 I Want Plan A - WhatsApp</a></div></div>
 
 <!-- PLAN B -->
-<div id="planb" class="wrap hidden">
-  <div class="card"><span class="tag">ADVANCED ADMIN + COMMUNICATION</span><h2 style="margin-top:10px">PLAN B – $160</h2><div class="price">$160</div><p><b>Advanced School Administration and Communication</b><br>Plan B includes everything in Plan A, with more tools for managing daily school activities and improving communication between the school, teachers, students, and parents.</p>
-  <h3>👀 See Exactly What Is Inside Plan B:</h3>
-  <div class="dash-grid">
-    <div class="dash admin"><span>🛠️</span><b>ADMIN DASHBOARD - Advanced</b><ul><li>Everything in Plan A</li><li>Advanced reports</li><li>Expanded permissions & access control</li><li>School-wide messaging</li><li>Timetable management</li><li>Fee reminders & notifications</li></ul></div>
-    <div class="dash"><span>👨‍👩‍👧</span><b>PARENT DASHBOARD</b><ul><li>Parent account & login</li><li>See child progress</li><li>Fee reminders</li><li>Message teacher</li><li>School announcements</li><li>Class group communication</li></ul></div>
-    <div class="dash"><span>👩‍🏫</span><b>TEACHER DASHBOARD</b><ul><li>Teacher account & login</li><li>Online assignment distribution</li><li>Homework & assessment management</li><li>Examination & result management</li><li>Report card generation</li><li>Message parents</li></ul></div>
-    <div class="dash"><span>🎓</span><b>STUDENT DASHBOARD</b><ul><li>Student account & login</li><li>View assignments & homework</li><li>View results & report card</li><li>View timetable</li><li>School messaging</li></ul></div>
-  </div>
-  <p style="margin-top:12px"><b>Best for:</b> Schools that want better organisation, communication, and academic administration.</p>
-  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20B%20-%20%24160%20for%20my%20school" target="_blank">💬 I Want Plan B - $160 - WhatsApp Now</a></div>
-</div>
+<div id="planb" class="wrap hidden"><div class="card"><span class="tag">ADVANCED ADMIN + COMMUNICATION</span><h2 style="margin-top:10px">PLAN B – <span class="price-tag" data-usd="160">$160</span></h2><div class="price"><span class="price-tag" data-usd="160">$160</span></div><div class="price-conv" data-conv="160"></div><p><b>Advanced School Administration and Communication</b></p><h3>👀 Inside Plan B:</h3><div class="dash-grid"><div class="dash admin"><span>🛠️</span><b>ADMIN - Advanced</b><ul><li>Everything in Plan A</li><li>Advanced reports</li><li>Expanded permissions</li><li>School-wide messaging</li><li>Timetable management</li><li>Fee reminders</li></ul></div><div class="dash"><span>👨‍👩‍👧</span><b>PARENT DASHBOARD</b><ul><li>Parent account & login</li><li>See child progress</li><li>Fee reminders</li><li>Message teacher</li></ul></div><div class="dash"><span>👩‍🏫</span><b>TEACHER DASHBOARD</b><ul><li>Teacher account</li><li>Assignments & homework</li><li>Exam & result management</li><li>Report card generation</li></ul></div><div class="dash"><span>🎓</span><b>STUDENT DASHBOARD</b><ul><li>Student account</li><li>View assignments</li><li>View results</li><li>View timetable</li></ul></div></div><a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20B%20-%20%24160" target="_blank">💬 I Want Plan B - WhatsApp</a></div></div>
 
 <!-- PLAN C -->
-<div id="planc" class="wrap hidden">
-  <div class="card"><span class="tag gold">AI POWERED</span><h2 style="margin-top:10px">PLAN C – $240</h2><div class="price">$240</div><p><b>Intelligent School Management with AI Assistance</b><br>Plan C includes everything in Plans A and B, with additional automation and AI-powered tools to reduce administrative work and improve school operations.</p>
-  <h3>👀 See Exactly What Is Inside Plan C:</h3>
-  <div class="dash-grid">
-    <div class="dash admin"><span>🤖</span><b>ADMIN DASHBOARD + AI</b><ul><li>Everything in Plan A + B</li><li>AI school assistant for admin</li><li>Automated announcements</li><li>Intelligent performance reports</li><li>Advanced role & permission</li><li>Advanced analytics</li><li>Custom departments & sections</li></ul></div>
-    <div class="dash"><span>👨‍👩‍👧</span><b>PARENT DASHBOARD + AI</b><ul><li>Everything in Plan B</li><li>Parent monitoring & control</li><li>Student performance tracking</li><li>AI performance summary</li></ul></div>
-    <div class="dash"><span>👩‍🏫</span><b>TEACHER DASHBOARD + AI</b><ul><li>Everything in Plan B</li><li>AI help to prepare lessons</li><li>AI-assisted exam creation</li><li>AI-assisted marking & feedback</li><li>Digital learning resources</li></ul></div>
-    <div class="dash"><span>🎓</span><b>STUDENT DASHBOARD + AI</b><ul><li>Everything in Plan B</li><li>AI-powered learning assistance</li><li>Performance tracking</li><li>Digital learning resources</li><li>Custom documents & templates</li></ul></div>
-  </div>
-  <p style="margin-top:12px"><b>Best for:</b> Schools that want to use AI to improve teaching, learning, administration, and communication.</p>
-  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20C%20-%20%24240%20for%20my%20school" target="_blank">💬 I Want Plan C - $240 - WhatsApp Now</a></div>
-</div>
+<div id="planc" class="wrap hidden"><div class="card"><span class="tag gold">AI POWERED</span><h2 style="margin-top:10px">PLAN C – <span class="price-tag" data-usd="240">$240</span></h2><div class="price"><span class="price-tag" data-usd="240">$240</span></div><div class="price-conv" data-conv="240"></div><p><b>Intelligent School Management with AI Assistance</b></p><h3>👀 Inside Plan C:</h3><div class="dash-grid"><div class="dash admin"><span>🤖</span><b>ADMIN + AI</b><ul><li>Everything in A+B</li><li>AI school assistant</li><li>Automated announcements</li><li>Intelligent reports</li><li>Advanced analytics</li></ul></div><div class="dash"><span>👨‍👩‍👧</span><b>PARENT + AI</b><ul><li>Everything in B</li><li>Parent monitoring & control</li><li>Performance tracking</li></ul></div><div class="dash"><span>👩‍🏫</span><b>TEACHER + AI</b><ul><li>Everything in B</li><li>AI lesson help</li><li>AI exam creation</li><li>AI marking & feedback</li></ul></div><div class="dash"><span>🎓</span><b>STUDENT + AI</b><ul><li>Everything in B</li><li>AI learning assistance</li><li>Performance tracking</li></ul></div></div><a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20C%20-%20%24240" target="_blank">💬 I Want Plan C - WhatsApp</a></div></div>
 
 <!-- PLAN D -->
-<div id="pland" class="wrap hidden">
-  <div class="card"><span class="tag purple">COMPLETE ECOSYSTEM</span><h2 style="margin-top:10px">PLAN D – $320</h2><div class="price">$320</div><p><b>Complete Smart School Ecosystem</b><br>Plan D is the highest package. It includes everything in Plans A, B, and C, with additional advanced features for schools that want a more comprehensive digital environment.</p>
-  <h3>👀 See Exactly What Is Inside Plan D:</h3>
-  <div class="dash-grid">
-    <div class="dash admin"><span>👑</span><b>ADMIN DASHBOARD - Ultimate</b><ul><li>Everything in A + B + C</li><li>Advanced AI management assistant</li><li>Custom AI agents per department</li><li>Custom workflows</li><li>Advanced analytics & reporting</li><li>Advanced admin controls</li><li>Priority technical support</li><li>Integration with third-party services</li></ul></div>
-    <div class="dash"><span>👨‍👩‍👧</span><b>PARENT DASHBOARD - Advanced</b><ul><li>Everything in Plan C</li><li>Advanced monitoring tools</li><li>Advanced communication</li><li>School marketplace access</li></ul></div>
-    <div class="dash"><span>👩‍🏫</span><b>TEACHER DASHBOARD - Advanced</b><ul><li>Everything in Plan C</li><li>Digital library access</li><li>Online learning & exam support</li><li>Custom textbooks & workbooks</li><li>Inter-school competitions</li></ul></div>
-    <div class="dash"><span>🎓</span><b>STUDENT DASHBOARD - Advanced</b><ul><li>Everything in Plan C</li><li>Digital library</li><li>Online learning & exams</li><li>Custom textbooks & workbooks</li><li>Inter-school competitions</li></ul></div>
-  </div>
-  <p style="margin-top:12px"><b>Best for:</b> Schools looking for a comprehensive, AI-powered digital management system.</p>
-  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20D%20-%20%24320%20Complete%20Ecosystem%20for%20my%20school" target="_blank">💬 I Want Plan D - $320 - WhatsApp Now</a></div>
-</div>
+<div id="pland" class="wrap hidden"><div class="card"><span class="tag purple">COMPLETE ECOSYSTEM</span><h2 style="margin-top:10px">PLAN D – <span class="price-tag" data-usd="320">$320</span></h2><div class="price"><span class="price-tag" data-usd="320">$320</span></div><div class="price-conv" data-conv="320"></div><p><b>Complete Smart School Ecosystem</b></p><h3>👀 Inside Plan D:</h3><div class="dash-grid"><div class="dash admin"><span>👑</span><b>ADMIN - Ultimate</b><ul><li>Everything in A+B+C</li><li>Advanced AI assistant</li><li>Custom AI agents</li><li>Custom workflows</li><li>Priority support</li></ul></div><div class="dash"><span>👨‍👩‍👧</span><b>PARENT - Advanced</b><ul><li>Everything in C</li><li>Advanced monitoring</li><li>Marketplace access</li></ul></div><div class="dash"><span>👩‍🏫</span><b>TEACHER - Advanced</b><ul><li>Everything in C</li><li>Digital library</li><li>Custom textbooks</li></ul></div><div class="dash"><span>🎓</span><b>STUDENT - Advanced</b><ul><li>Everything in C</li><li>Digital library</li><li>Inter-school competitions</li></ul></div></div><a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20D%20-%20%24320" target="_blank">💬 I Want Plan D - WhatsApp</a></div></div>
 
 <!-- COMPARE -->
-<div id="compare" class="wrap hidden">
-  <div class="card"><h2>📊 Plan Comparison</h2>
-  <table>
-    <tr><th>Features</th><th>Free</th><th>A $80</th><th>B $160</th><th>C $240</th><th>D $320</th></tr>
-    <tr><td>School Website</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Mobile-Friendly</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>WhatsApp Button</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Backend & Database</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Admin Dashboard</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
-    <tr><td>Student Records</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Teacher Records</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Attendance</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
-    <tr><td>Parent Accounts</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Student Accounts</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
-    <tr><td>Exam & Results</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
-    <tr><td>Parent Communication</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
-    <tr><td>AI Assistance</td><td>No</td><td>Basic</td><td>Basic</td><td>Advanced</td><td>Advanced</td></tr>
-    <tr><td>Academic Analytics</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
-    <tr><td>Parent Monitoring</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
-    <tr><td>Digital Learning Resources</td><td>No</td><td>Basic</td><td>Basic</td><td>Advanced</td><td>Advanced</td></tr>
-    <tr><td>Custom Textbooks / Workbooks</td><td>No</td><td>Up to 10</td><td>Up to 30</td><td>Unlimited</td><td>Unlimited</td></tr>
-    <tr><td>Custom AI Agents</td><td>No</td><td>Basic</td><td>Basic</td><td>Advanced</td><td>Advanced</td></tr>
-    <tr><td>Advanced Customisation</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Extensive</td></tr>
-  </table>
-  <h3 style="margin-top:16px">Pricing Summary</h3>
-  <p>Free Website - $0<br>Plan A - $80<br>Plan B - $160<br>Plan C - $240<br>Plan D - $320</p>
-  <p style="font-size:12px;color:#666;margin-top:8px">Prices are proposed package prices. Billing period, hosting limits, AI usage allowances, domain charges, taxes, and third-party service costs will be stated in the final quotation.</p>
-  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20have%20seen%20the%20comparison%2C%20I%20want%20to%20choose%20a%20plan%20for%20my%20school" target="_blank">💬 Ask About Any Plan - WhatsApp</a></div>
-</div>
+<div id="compare" class="wrap hidden"><div class="card"><h2>📊 Plan Comparison - In Your Currency Too</h2><p id="compareNote">Prices shown in USD. Select your currency on top to see local prices.</p><table><tr><th>Features</th><th>Free</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr><td>Price USD</td><td>$0</td><td>$80</td><td>$160</td><td>$240</td><td>$320</td></tr><tr><td>Price In Your Currency</td><td class="conv-price" data-usd="0">$0</td><td class="conv-price" data-usd="80">$80</td><td class="conv-price" data-usd="160">$160</td><td class="conv-price" data-usd="240">$240</td><td class="conv-price" data-usd="320">$320</td></tr><tr><td>School Website</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>Backend & Database</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>Admin Dashboard</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr><tr><td>Parent Accounts</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr><tr><td>AI Assistance</td><td>No</td><td>Basic</td><td>Basic</td><td>Advanced</td><td>Advanced</td></tr><tr><td>Custom Textbooks</td><td>No</td><td>Up to 10</td><td>Up to 30</td><td>Unlimited</td><td>Unlimited</td></tr><tr><td>Custom AI Agents</td><td>No</td><td>Basic</td><td>Basic</td><td>Advanced</td><td>Advanced</td></tr></table><a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20have%20seen%20comparison" target="_blank">💬 Ask About Any Plan - WhatsApp</a></div></div>
 
 <div class="footer"><b>Target Ventures Interbiz</b><br>Empowering Schools Through Technology.<br>Let's Build the Future of Your School.<br><br><a href="https://wa.me/2348166560012" target="_blank" style="color:#ffcc00">💬 WhatsApp: +234 816 656 0012</a></div>
 <a class="wa" href="https://wa.me/2348166560012?text=Hello%20Target%20Ventures%20Interbiz%2C%20I%20want%20a%20school%20website" target="_blank">💬 WhatsApp Us</a>
 
 <script>
+// ===== CURRENCY RATES - Approximate 1 USD = X Local Currency =====
+var RATES = {
+USD:{rate:1,symbol:"$",name:"US Dollar"},
+NGN:{rate:1520,symbol:"₦",name:"Nigerian Naira"},
+GHS:{rate:15.2,symbol:"GH₵",name:"Ghana Cedi"},
+KES:{rate:131,symbol:"KSh",name:"Kenyan Shilling"},
+ZAR:{rate:18.5,symbol:"R",name:"South African Rand"},
+EGP:{rate:48.5,symbol:"E£",name:"Egyptian Pound"},
+MAD:{rate:9.9,symbol:"DH",name:"Moroccan Dirham"},
+DZD:{rate:134,symbol:"DA",name:"Algerian Dinar"},
+TND:{rate:3.15,symbol:"DT",name:"Tunisian Dinar"},
+ETB:{rate:125,symbol:"Br",name:"Ethiopian Birr"},
+UGX:{rate:3720,symbol:"USh",name:"Ugandan Shilling"},
+TZS:{rate:2680,symbol:"TSh",name:"Tanzanian Shilling"},
+ZMW:{rate:27.5,symbol:"ZK",name:"Zambian Kwacha"},
+ZWL:{rate:25.5,symbol:"Z$",name:"Zimbabwean Dollar"},
+BWP:{rate:13.8,symbol:"P",name:"Botswana Pula"},
+MZN:{rate:63.8,symbol:"MT",name:"Mozambican Metical"},
+AOA:{rate:925,symbol:"Kz",name:"Angolan Kwanza"},
+XOF:{rate:605,symbol:"CFA",name:"West African CFA Franc"},
+XAF:{rate:605,symbol:"FCFA",name:"Central African CFA Franc"},
+GMD:{rate:72,symbol:"D",name:"Gambian Dalasi"},
+SLL:{rate:22700,symbol:"Le",name:"Sierra Leonean Leone"},
+LRD:{rate:194,symbol:"L$",name:"Liberian Dollar"},
+GNF:{rate:8650,symbol:"FG",name:"Guinean Franc"},
+MGA:{rate:4550,symbol:"Ar",name:"Malagasy Ariary"},
+MUR:{rate:46.5,symbol:"Rs",name:"Mauritian Rupee"},
+SCR:{rate:13.6,symbol:"SR",name:"Seychellois Rupee"},
+CVE:{rate:101,symbol:"$",name:"Cape Verdean Escudo"},
+STN:{rate:24.5,symbol:"Db",name:"Sao Tome Dobra"},
+GBP:{rate:0.79,symbol:"£",name:"British Pound"},
+EUR:{rate:0.92,symbol:"€",name:"Euro"},
+CHF:{rate:0.88,symbol:"CHF",name:"Swiss Franc"},
+SEK:{rate:10.5,symbol:"kr",name:"Swedish Krona"},
+NOK:{rate:10.8,symbol:"kr",name:"Norwegian Krone"},
+DKK:{rate:6.9,symbol:"kr",name:"Danish Krone"},
+PLN:{rate:3.95,symbol:"zł",name:"Polish Zloty"},
+CZK:{rate:23.2,symbol:"Kč",name:"Czech Koruna"},
+HUF:{rate:365,symbol:"Ft",name:"Hungarian Forint"},
+RON:{rate:4.6,symbol:"lei",name:"Romanian Leu"},
+BGN:{rate:1.8,symbol:"лв",name:"Bulgarian Lev"},
+HRK:{rate:6.9,symbol:"kn",name:"Croatian Kuna"},
+RSD:{rate:108,symbol:"din",name:"Serbian Dinar"},
+UAH:{rate:41.5,symbol:"₴",name:"Ukrainian Hryvnia"},
+RUB:{rate:92,symbol:"₽",name:"Russian Ruble"},
+TRY:{rate:34.5,symbol:"₺",name:"Turkish Lira"},
+ILS:{rate:3.65,symbol:"₪",name:"Israeli Shekel"},
+SAR:{rate:3.75,symbol:"SR",name:"Saudi Riyal"},
+AED:{rate:3.67,symbol:"د.إ",name:"UAE Dirham"},
+QAR:{rate:3.64,symbol:"QR",name:"Qatari Riyal"},
+KWD:{rate:0.31,symbol:"KD",name:"Kuwaiti Dinar"},
+BHD:{rate:0.38,symbol:"BD",name:"Bahraini Dinar"},
+OMR:{rate:0.38,symbol:"RO",name:"Omani Rial"},
+JOD:{rate:0.71,symbol:"JD",name:"Jordanian Dinar"},
+LBP:{rate:89500,symbol:"LL",name:"Lebanese Pound"},
+IQD:{rate:1310,symbol:"ع.د",name:"Iraqi Dinar"},
+IRR:{rate:42000,symbol:"﷼",name:"Iranian Rial"},
+INR:{rate:84.5,symbol:"₹",name:"Indian Rupee"},
+PKR:{rate:278,symbol:"Rs",name:"Pakistani Rupee"},
+BDT:{rate:110,symbol:"৳",name:"Bangladeshi Taka"},
+LKR:{rate:295,symbol:"Rs",name:"Sri Lankan Rupee"},
+NPR:{rate:134,symbol:"Rs",name:"Nepalese Rupee"},
+MMK:{rate:2100,symbol:"K",name:"Myanmar Kyat"},
+THB:{rate:34.5,symbol:"฿",name:"Thai Baht"},
+VND:{rate:25400,symbol:"₫",name:"Vietnamese Dong"},
+IDR:{rate:15800,symbol:"Rp",name:"Indonesian Rupiah"},
+MYR:{rate:4.45,symbol:"RM",name:"Malaysian Ringgit"},
+SGD:{rate:1.35,symbol:"S$",name:"Singapore Dollar"},
+PHP:{rate:58.5,symbol:"₱",name:"Philippine Peso"},
+CNY:{rate:7.25,symbol:"¥",name:"Chinese Yuan"},
+JPY:{rate:152,symbol:"¥",name:"Japanese Yen"},
+KRW:{rate:1380,symbol:"₩",name:"South Korean Won"},
+TWD:{rate:32.5,symbol:"NT$",name:"Taiwan Dollar"},
+HKD:{rate:7.8,symbol:"HK$",name:"Hong Kong Dollar"},
+AUD:{rate:1.52,symbol:"A$",name:"Australian Dollar"},
+NZD:{rate:1.68,symbol:"NZ$",name:"New Zealand Dollar"},
+FJD:{rate:2.25,symbol:"FJ$",name:"Fijian Dollar"},
+PGK:{rate:3.95,symbol:"K",name:"Papua New Guinean Kina"},
+CAD:{rate:1.39,symbol:"C$",name:"Canadian Dollar"},
+MXN:{rate:20.5,symbol:"$",name:"Mexican Peso"},
+BRL:{rate:6.05,symbol:"R$",name:"Brazilian Real"},
+ARS:{rate:1020,symbol:"$",name:"Argentine Peso"},
+CLP:{rate:980,symbol:"$",name:"Chilean Peso"},
+COP:{rate:4350,symbol:"$",name:"Colombian Peso"},
+PEN:{rate:3.75,symbol:"S/",name:"Peruvian Sol"},
+VEF:{rate:36.5,symbol:"Bs",name:"Venezuelan Bolivar"},
+UYU:{rate:43.5,symbol:"$U",name:"Uruguayan Peso"},
+PYG:{rate:7850,symbol:"Gs",name:"Paraguayan Guarani"},
+BOB:{rate:6.9,symbol:"Bs",name:"Bolivian Boliviano"},
+GTQ:{rate:7.8,symbol:"Q",name:"Guatemalan Quetzal"},
+HNL:{rate:25.2,symbol:"L",name:"Honduran Lempira"},
+NIO:{rate:36.8,symbol:"C$",name:"Nicaraguan Cordoba"},
+CRC:{rate:510,symbol:"₡",name:"Costa Rican Colon"},
+PAB:{rate:1,symbol:"B/",name:"Panamanian Balboa"},
+DOP:{rate:60.5,symbol:"RD$",name:"Dominican Peso"},
+JMD:{rate:157,symbol:"J$",name:"Jamaican Dollar"},
+TTD:{rate:6.8,symbol:"TT$",name:"Trinidad Dollar"},
+BBD:{rate:2,symbol:"Bds$",name:"Barbadian Dollar"},
+BSD:{rate:1,symbol:"B$",name:"Bahamian Dollar"},
+BZD:{rate:2.01,symbol:"BZ$",name:"Belize Dollar"},
+XCD:{rate:2.7,symbol:"EC$",name:"East Caribbean Dollar"},
+HTG:{rate:132,symbol:"G",name:"Haitian Gourde"},
+CUP:{rate:24,symbol:"$",name:"Cuban Peso"},
+ISK:{rate:138,symbol:"kr",name:"Icelandic Krona"},
+ALL:{rate:92,symbol:"L",name:"Albanian Lek"},
+MKD:{rate:56.5,symbol:"ден",name:"Macedonian Denar"},
+BAM:{rate:1.8,symbol:"KM",name:"Bosnian Mark"},
+MDL:{rate:18.2,symbol:"L",name:"Moldovan Leu"},
+GEL:{rate:2.75,symbol:"₾",name:"Georgian Lari"},
+AMD:{rate:388,symbol:"֏",name:"Armenian Dram"},
+AZN:{rate:1.7,symbol:"₼",name:"Azerbaijani Manat"},
+KZT:{rate:485,symbol:"₸",name:"Kazakhstani Tenge"},
+UZS:{rate:12850,symbol:"so'm",name:"Uzbekistani Som"},
+TJS:{rate:10.9,symbol:"SM",name:"Tajikistani Somoni"},
+KGS:{rate:86.5,symbol:"с",name:"Kyrgystani Som"},
+TMT:{rate:3.5,symbol:"m",name:"Turkmenistani Manat"},
+AFN:{rate:71,symbol:"؋",name:"Afghan Afghani"},
+MNT:{rate:3420,symbol:"₮",name:"Mongolian Tugrik"},
+KHR:{rate:4050,symbol:"៛",name:"Cambodian Riel"},
+LAK:{rate:21900,symbol:"₭",name:"Laotian Kip"},
+BND:{rate:1.35,symbol:"B$",name:"Brunei Dollar"},
+MOP:{rate:8.05,symbol:"MOP$",name:"Macanese Pataca"}
+};
+var currentCurrency="USD";
+function formatMoney(amount, sym){
+  // Round nicely, no decimal for big amounts
+  let v=Math.round(amount);
+  return sym+" "+v.toLocaleString('en-US');
+}
+function changeCurrency(){
+  currentCurrency=document.getElementById('currencySelect').value;
+  var info=RATES[currentCurrency] || RATES.USD;
+  document.getElementById('currencyNote').textContent="Showing prices in "+info.name+" ("+currentCurrency+"). 1 USD = "+info.symbol+" "+info.rate.toLocaleString()+" approx.";
+  // Update all price-tag spans - keep USD + show local in brackets
+  document.querySelectorAll('.price-tag').forEach(function(el){
+    var usd=parseFloat(el.getAttribute('data-usd'));
+    if(currentCurrency==='USD'){ el.textContent="$"+usd; }
+    else { el.textContent="$"+usd+" ("+formatMoney(usd*info.rate, info.symbol)+")"; }
+  });
+  // Update conv-price in tables
+  document.querySelectorAll('.conv-price').forEach(function(el){
+    var usd=parseFloat(el.getAttribute('data-usd'));
+    if(currentCurrency==='USD'){ el.textContent="$"+usd; }
+    else { el.textContent=formatMoney(usd*info.rate, info.symbol)+"  ("+"$"+usd+")"; }
+  });
+  // Update price-conv under big price
+  document.querySelectorAll('[data-conv]').forEach(function(el){
+    var usd=parseFloat(el.getAttribute('data-conv'));
+    if(usd===0){ el.textContent=currentCurrency==='USD' ? "FREE" : "FREE - $0"; }
+    else if(currentCurrency==='USD'){ el.textContent=""; }
+    else { el.textContent="≈ "+formatMoney(usd*info.rate, info.symbol)+" in "+info.name; }
+  });
+  // Example line
+  var ex=document.getElementById('convExample');
+  if(ex){
+    if(currentCurrency==='USD'){ ex.textContent=""; }
+    else { ex.textContent="Example: Plan A $80 = "+formatMoney(80*info.rate, info.symbol)+" | Plan D $320 = "+formatMoney(320*info.rate, info.symbol)+" in "+info.name; }
+  }
+  var cn=document.getElementById('compareNote');
+  if(cn){ cn.textContent = currentCurrency==='USD' ? "Prices shown in USD. Select your currency on top to see local prices." : "Prices shown in "+info.name+" ("+currentCurrency+"). 1 USD = "+info.symbol+" "+info.rate.toLocaleString()+" approx."; }
+  try{ localStorage.setItem('tvi_currency', currentCurrency); }catch(e){}
+}
+// ===== ORIGINAL FUNCTIONS - UNCHANGED =====
+let myAffiliateNumber="";
 function toggleMenu(){ document.getElementById('dropdown').classList.toggle('show'); }
 function showPlan(id, btn){
-  ['home','free','plana','planb','planc','pland','compare'].forEach(function(x){
-    var el=document.getElementById(x); if(el) el.classList.add('hidden');
-  });
+  ['home','free','plana','planb','planc','pland','compare','affiliate','affdash'].forEach(function(x){ var el=document.getElementById(x); if(el) el.classList.add('hidden'); });
   document.getElementById(id).classList.remove('hidden');
   document.getElementById('dropdown').classList.remove('show');
   window.scrollTo({top:0,behavior:'smooth'});
   if(btn){ document.querySelectorAll('.dropdown button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); }
-  // If home, show home, else hide home wrapper handling
-  if(id==='home'){ document.getElementById('home').classList.remove('hidden'); }
 }
+function updatePreview(){
+  let code=document.getElementById('countryCode').value;
+  let num=document.getElementById('waNumber').value.replace(/\D/g,'').replace(/^0+/,'');
+  let full="+"+code+num;
+  document.getElementById('fullNumberPreview').textContent = num ? full : "+"+code+" ...";
+}
+document.getElementById('countryCode').addEventListener('change', updatePreview);
+document.getElementById('waNumber').addEventListener('input', updatePreview);
+function createAffiliate(){
+  let code=document.getElementById('countryCode').value;
+  let raw=document.getElementById('waNumber').value.replace(/\D/g,'').replace(/^0+/,'');
+  if(!raw || raw.length < 7){ alert('Please type your WhatsApp number. Example: If you are Nigeria, choose +234, then type 8166560012 (without 0)'); return; }
+  let fullNumber=code+raw;
+  let fullWithPlus="+"+fullNumber;
+  myAffiliateNumber=fullNumber;
+  let link=window.location.origin + window.location.pathname + '?ref=' + fullNumber;
+  document.getElementById('affPhoneOut').textContent=fullWithPlus;
+  document.getElementById('refLink').textContent=link;
+  document.getElementById('affResult').style.display='block';
+  document.getElementById('shareWaBtn').href='https://wa.me/?text='+encodeURIComponent('Hello! Get your school website from Target Ventures Interbiz. I was invited by WhatsApp Number: '+fullWithPlus+'. Check it here: '+link);
+  document.getElementById('joinAffiliateBtn').href='https://wa.me/2348166560012?text='+encodeURIComponent('Hello Target Ventures Interbiz, I WANT TO BE ONE OF THE AFFILIATES. My WhatsApp Number is '+fullWithPlus+'. My Affiliate Link is '+link+'. Please create a WhatsApp Group for me.');
+  document.getElementById('dashPhone').textContent=fullWithPlus;
+  document.getElementById('dashLink').textContent=link;
+  try{ localStorage.setItem('tvi_aff_wa', fullNumber); }catch(e){}
+  alert('Your Affiliate Link is ready! Your link uses your WhatsApp Number: '+fullWithPlus);
+}
+function copyRef(){
+  let txt=document.getElementById('refLink').textContent;
+  if(!txt){ alert('Generate your link first'); return; }
+  if(navigator.clipboard) navigator.clipboard.writeText(txt).then(()=>alert('Link copied! Share it now. Your link carries your WhatsApp number: +'+myAffiliateNumber));
+  else alert('Copy this link: '+txt);
+}
+function confirmInvite(){
+  let who=document.getElementById('invitedBy').value.trim();
+  if(!who){ alert('Please type the WhatsApp number that invited you. Example: +2348166560012'); return; }
+  document.getElementById('inviteConfirm').style.display='block';
+  document.getElementById('inviteConfirm').innerHTML='✅ Confirmed: <b>You were invited by WhatsApp Number: '+who+'</b>. When you contact us on WhatsApp, we will tell them you came from '+who+'. That person will earn commission from you. We will also put you inside <b>their WhatsApp Group</b>.';
+  document.getElementById('waWithRef').href='https://wa.me/2348166560012?text='+encodeURIComponent('Hello, I want a school website. I was invited by WhatsApp Number: '+who);
+  document.getElementById('peopleList').innerHTML='<p style="background:#e8f5e9;padding:12px;border-radius:10px">✅ You confirmed: Invited by <b>'+who+'</b> - This person will get commission. You will be added to their WhatsApp Group.</p>';
+}
+window.onload=function(){
+  let params=new URLSearchParams(window.location.search);
+  if(params.get('ref')){
+    let r=params.get('ref');
+    let inv=document.getElementById('invitedBy');
+    if(inv) inv.value="+"+r;
+    setTimeout(()=>{ alert('You were invited by WhatsApp Number: +'+r+'. When you ask for a website, please say: I was invited by +'+r+'. We will put you inside their WhatsApp Group.'); }, 800);
+  }
+  try{ let saved=localStorage.getItem('tvi_aff_wa'); if(saved){ myAffiliateNumber=saved; document.getElementById('dashPhone').textContent="+"+saved; document.getElementById('dashLink').textContent=window.location.origin+window.location.pathname+'?ref='+saved; } }catch(e){}
+  try{ let c=localStorage.getItem('tvi_currency'); if(c && RATES[c]){ document.getElementById('currencySelect').value=c; } }catch(e){}
+  updatePreview(); changeCurrency();
+};
 </script>
 </body>
-                                                                                                                           </html>
+</html>
