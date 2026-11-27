@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Target Ventures Interbiz - School Website Hosting, AI & Smart School Management</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f4f6fb;color:#111}
+a{text-decoration:none}
+/* TOP BAR */
+.top{background:#0a1a3f;color:#fff;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100}
+.logo{font-weight:900;font-size:18px;line-height:1.1}.logo span{color:#ffcc00;font-size:12px;display:block}
+.menu-btn{background:#ffcc00;border:none;padding:10px 14px;border-radius:10px;font-size:20px;font-weight:900;cursor:pointer}
+/* DROPDOWN */
+.dropdown{display:none;background:#fff;border-radius:0 0 16px 16px;box-shadow:0 10px 30px rgba(0,0,0,.15);padding:10px;position:sticky;top:62px;z-index:99}
+.dropdown.show{display:block}
+.dropdown button{width:100%;text-align:left;padding:14px;border:none;border-bottom:1px solid #eee;background:#fff;cursor:pointer;font-size:15px;display:flex;justify-content:space-between;align-items:center}
+.dropdown button b{font-size:16px}.dropdown button small{color:#666;display:block}
+.dropdown button.active{background:#0a1a3f;color:#fff;border-radius:10px}.dropdown button.active small{color:#ffcc00}
+.dropdown button:last-child{border:none}
+/* HERO */
+.hero{background:linear-gradient(135deg,#0a1a3f,#1a3a8f,#00a651);color:#fff;padding:28px 16px;text-align:center}
+.hero h1{font-size:28px;line-height:1.1}.hero h1 span{color:#ffcc00}
+.hero p{margin:12px 0;font-size:15px;line-height:1.6;opacity:.95}
+.hero-btn{display:inline-block;background:#ffcc00;color:#000;padding:14px 22px;border-radius:99px;font-weight:900;margin:6px}
+.hero-btn2{display:inline-block;background:#fff;color:#0a1a3f;padding:14px 22px;border-radius:99px;font-weight:900;margin:6px}
+.badge{display:inline-block;background:#ffffff22;border:1px solid #ffffff55;padding:6px 12px;border-radius:99px;font-size:12px;margin:4px}
+/* CONTAINER */
+.wrap{max-width:720px;margin:0 auto;padding:14px}
+.card{background:#fff;border-radius:18px;padding:18px;margin:12px 0;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.card h2{font-size:20px;margin-bottom:6px}.card h3{font-size:16px;margin:14px 0 8px;color:#0a1a3f}
+.card p{font-size:14px;line-height:1.7;color:#333}
+.price{font-size:32px;font-weight:900;color:#0a1a3f}.price small{font-size:14px;color:#666}
+.tag{display:inline-block;background:#e8f5e9;color:#0a7a3a;padding:5px 10px;border-radius:99px;font-size:12px;font-weight:800}
+.tag.blue{background:#e3f2fd;color:#0a1a3f}.tag.gold{background:#fff3cd;color:#7a5a00}.tag.purple{background:#f3e5f5;color:#6a1b9a}
+/* DASHBOARD PREVIEW */
+.dash-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.dash{background:#f8f9ff;border:1px solid #e0e6ff;border-radius:14px;padding:14px}
+.dash span{font-size:28px}.dash b{display:block;margin:6px 0;font-size:15px}.dash ul{list-style:none;font-size:13px;line-height:1.6;color:#333}.dash ul li:before{content:"✓ ";color:#00a651;font-weight:900}
+.dash.admin{background:#0a1a3f;color:#fff;border-color:#0a1a3f}.dash.admin ul{color:#ddd}.dash.admin ul li:before{color:#ffcc00}
+ul.check{list-style:none;font-size:14px;line-height:1.8}.check li:before{content:"✓ ";color:#00a651;font-weight:900}
+/* COMPARE */
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:10px;overflow-x:auto;display:block}
+th,td{padding:10px;border-bottom:1px solid #eee;text-align:left;white-space:nowrap}th{background:#0a1a3f;color:#fff}td:first-child{font-weight:700}
+.wa{position:fixed;bottom:16px;right:16px;background:#25D366;color:#fff;padding:14px 18px;border-radius:99px;font-weight:900;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:200}
+.wa-btn{display:block;text-align:center;background:#25D366;color:#fff;padding:14px;border-radius:12px;font-weight:900;margin-top:12px}
+.wa-btn2{display:block;text-align:center;background:#0a1a3f;color:#fff;padding:14px;border-radius:12px;font-weight:900;margin-top:8px}
+.footer{background:#0a1a3f;color:#fff;padding:22px 16px;text-align:center;margin-top:20px}.footer b{color:#ffcc00}
+.hidden{display:none}
+.note{background:#fff3cd;border:1px solid #ffe082;padding:12px;border-radius:12px;font-size:13px;line-height:1.6;margin:10px 0}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="logo">TARGET VENTURES<br>INTERBIZ<span>School Website • AI • Smart Management</span></div>
+  <button class="menu-btn" onclick="toggleMenu()">☰ PLANS ▼</button>
+</div>
+
+<div class="dropdown" id="dropdown">
+  <button onclick="showPlan('home',this)"><div><b>🏠 Home Page</b><small>See all plans at a glance</small></div><span>→</span></button>
+  <button onclick="showPlan('free',this)"><div><b>🆓 FREE PLAN - $0</b><small>Professional School Website Only</small></div><span>→</span></button>
+  <button onclick="showPlan('plana',this)" class="active"><div><b>📘 PLAN A - $80</b><small>Basic Smart School Management</small></div><span>→</span></button>
+  <button onclick="showPlan('planb',this)"><div><b>📗 PLAN B - $160</b><small>Advanced Admin + Communication</small></div><span>→</span></button>
+  <button onclick="showPlan('planc',this)"><div><b>📙 PLAN C - $240</b><small>Intelligent Management + AI</small></div><span>→</span></button>
+  <button onclick="showPlan('pland',this)"><div><b>👑 PLAN D - $320</b><small>Complete Smart School Ecosystem</small></div><span>→</span></button>
+  <button onclick="showPlan('compare',this)"><div><b>📊 Compare All Plans</b><small>See difference in one table</small></div><span>→</span></button>
+</div>
+
+<!-- HOME -->
+<div id="home">
+  <div class="hero">
+    <div><span class="badge">✦ One Website. Smarter School Management. Unlimited Possibilities.</span></div>
+    <h1>Target Ventures Interbiz<br><span>School Website Hosting, AI & Smart School Management Platform</span></h1>
+    <p>We provide schools with a modern website and an intelligent school management platform designed to simplify administration, improve communication, support teachers, engage parents, and help schools grow.</p>
+    <p><b>For Nursery • Primary • Secondary • College • University</b></p>
+    <a class="hero-btn" href="https://wa.me/2348166560012?text=Hello%20Target%20Ventures%20Interbiz%2C%20I%20want%20a%20school%20website%20for%20my%20school" target="_blank">💬 Chat On WhatsApp</a>
+    <a class="hero-btn2" href="#plans">See Plans ↓</a>
+  </div>
+
+  <div class="wrap" id="plans">
+    <div class="card"><h2>One Website For Every School</h2><p>Every school gets <b>one complete website</b> that it can customise to reflect its identity, activities, departments, programmes, and services. Schools do not need separate websites for different sections or levels.</p><p style="margin-top:8px">The difference between the paid plans is <b>the level of school management features, automation, and AI support</b> — not the type of website.</p></div>
+
+    <div class="card"><h2>Choose Your Plan - Tap To See Inside</h2><p>Tap any plan below to see exactly what is inside — Parent Dashboard, Teacher Dashboard, Student Dashboard and Admin Dashboard.</p>
+      <div class="dash-grid">
+        <div class="dash" onclick="showPlan('free',null)"><span>🆓</span><b>FREE - $0</b><ul><li>Professional website only</li><li>No login / No database</li></ul><p style="color:#0a7a3a;font-weight:900;margin-top:8px">View →</p></div>
+        <div class="dash" onclick="showPlan('plana',null)" style="border:2px solid #0a1a3f"><span>📘</span><b>PLAN A - $80</b><ul><li>Website + Basic Management</li><li>Admin Dashboard</li></ul><p style="color:#0a1a3f;font-weight:900;margin-top:8px">START WITH PLAN A →</p></div>
+        <div class="dash" onclick="showPlan('planb',null)"><span>📗</span><b>PLAN B - $160</b><ul><li>+ Parent, Teacher, Student</li><li>Results + Communication</li></ul><p style="color:#0a7a3a;font-weight:900;margin-top:8px">View →</p></div>
+        <div class="dash" onclick="showPlan('planc',null)"><span>📙</span><b>PLAN C - $240</b><ul><li>+ AI Assistant</li><li>Automation + Analytics</li></ul><p style="color:#0a7a3a;font-weight:900;margin-top:8px">View →</p></div>
+        <div class="dash" onclick="showPlan('pland',null)" style="grid-column:span 2;background:#0a1a3f;color:#fff"><span>👑</span><b>PLAN D - $320 - Complete Ecosystem</b><ul style="color:#ddd"><li>Everything + Custom AI Agents + Priority Support</li></ul><p style="color:#ffcc00;font-weight:900;margin-top:8px">View →</p></div>
+      </div>
+    </div>
+
+    <div class="card"><h2>Why Start With Plan A?</h2><p>You do not need to purchase every feature immediately. Start with Plan A at just <b>$80</b> and give your school a professional website and essential digital management tools. As your school grows, upgrade to Plan B, Plan C or Plan D. Your school can grow with the platform instead of having to start again with a different system.</p><a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20to%20start%20with%20Plan%20A%20-%20%2480%20for%20my%20school" target="_blank">💬 Start With Plan A - WhatsApp Us</a></div>
+
+    <div class="card"><h2>Additional Platform Features</h2><ul class="check"><li><b>Custom School Website</b> - Customise pages, departments, programmes, galleries</li><li><b>Parent Control System</b> - Monitor progress, receive announcements</li><li><b>AI School Assistant</b> - Help with admin, questions, teaching</li><li><b>Custom Textbooks & Workbooks</b> - Digital textbooks, workbooks, revision materials</li><li><b>Group Communication</b> - Admin, Teachers, Parents, Students</li><li><b>School Affiliate Programme</b> - Rewards for successful referrals</li><li><b>School Competitions</b> - Inter-school quizzes and challenges</li><li><b>Starlink & Community Connectivity</b> - Where feasible, explore connectivity solutions</li></ul></div>
+
+    <div class="card"><h2>Our Promise</h2><p>At Target Ventures Interbiz, our goal is to make modern school technology accessible and affordable. We want every school to have a professional online presence and the opportunity to benefit from digital administration, intelligent automation, and artificial intelligence.</p><p style="margin-top:8px"><b>Target Ventures Interbiz – Empowering Schools Through Technology. Let's Build the Future of Your School.</b></p></div>
+  </div>
+</div>
+
+<!-- FREE -->
+<div id="free" class="wrap hidden">
+  <div class="card"><span class="tag">FREE PLAN</span><h2 style="margin-top:10px">FREE PLAN – $0</h2><div class="price">$0 <small>One-time / Website Only</small></div><p><b>A Professional School Website at No Cost</b><br>The Free Plan is designed for schools that want an online presence without paying for school management software.</p>
+  <h3>What Is Inside:</h3><ul class="check"><li>Professional school website</li><li>School name, logo, motto, and contact information</li><li>About Us and school history sections</li><li>Admission information</li><li>School news and announcements</li><li>Photo gallery</li><li>School calendar and important dates</li><li>School location and contact details</li><li>WhatsApp contact button for enquiries</li><li>Basic website design and mobile-friendly layout</li></ul>
+  <div class="note"><b>Important:</b> The Free Plan provides a static website only. It does NOT include a database, backend management system, student accounts, teacher accounts, parent accounts, login system, administrative dashboard, or school management functions. Schools can upgrade whenever they are ready.</div>
+  <h3>Dashboards In This Plan:</h3><p>No dashboard. This is website only. No login.</p>
+  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20the%20FREE%20Plan%20-%20%240%20school%20website" target="_blank">💬 Get FREE Website - WhatsApp</a>
+  <a class="wa-btn2" href="#" onclick="showPlan('plana',null);return false">Upgrade To Plan A - $80 →</a></div>
+</div>
+
+<!-- PLAN A -->
+<div id="plana" class="wrap hidden">
+  <div class="card"><span class="tag blue">MOST POPULAR TO START</span><h2 style="margin-top:10px">PLAN A – $80</h2><div class="price">$80</div><p><b>Basic Smart School Management</b><br>Plan A is the starting point for schools ready to move beyond a simple website and begin managing essential school activities digitally. Includes everything in the Free Plan, plus:</p>
+  <h3>👀 See Exactly What Is Inside Plan A:</h3>
+  <div class="dash-grid">
+    <div class="dash admin"><span>🛠️</span><b>ADMIN DASHBOARD</b><ul><li>Secure admin dashboard</li><li>Basic student registration & records</li><li>Teacher & staff records</li><li>Class & department management</li><li>Basic attendance management</li><li>Basic student profile management</li><li>School announcements</li><li>Digital notice board</li><li>Basic fee records & payment tracking</li><li>Admin account management</li><li>Basic reports & statistics</li><li>Secure database & backend</li></ul></div>
+    <div class="dash"><span>👨‍👩‍👧</span><b>PARENT VIEW - Basic</b><ul><li>View school announcements</li><li>View school news</li><li>Contact school via WhatsApp</li><li>See basic school info</li></ul><p style="font-size:12px;color:#888;margin-top:8px">Full Parent Dashboard starts in Plan B</p></div>
+    <div class="dash"><span>👩‍🏫</span><b>TEACHER VIEW - Basic</b><ul><li>Teacher record & profile</li><li>View class list</li><li>View announcements</li></ul><p style="font-size:12px;color:#888;margin-top:8px">Full Teacher Dashboard starts in Plan B</p></div>
+    <div class="dash"><span>🎓</span><b>STUDENT VIEW - Basic</b><ul><li>Student profile & record</li><li>View school announcements</li><li>View school calendar</li></ul><p style="font-size:12px;color:#888;margin-top:8px">Full Student Dashboard starts in Plan B</p></div>
+  </div>
+  <p style="margin-top:12px"><b>Best for:</b> Schools beginning their digital transformation.</p>
+  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%20Target%20Ventures%20Interbiz%2C%20I%20want%20Plan%20A%20-%20%2480%20for%20my%20school" target="_blank">💬 I Want Plan A - $80 - WhatsApp Now</a></div>
+</div>
+
+<!-- PLAN B -->
+<div id="planb" class="wrap hidden">
+  <div class="card"><span class="tag">ADVANCED ADMIN + COMMUNICATION</span><h2 style="margin-top:10px">PLAN B – $160</h2><div class="price">$160</div><p><b>Advanced School Administration and Communication</b><br>Plan B includes everything in Plan A, with more tools for managing daily school activities and improving communication between the school, teachers, students, and parents.</p>
+  <h3>👀 See Exactly What Is Inside Plan B:</h3>
+  <div class="dash-grid">
+    <div class="dash admin"><span>🛠️</span><b>ADMIN DASHBOARD - Advanced</b><ul><li>Everything in Plan A</li><li>Advanced reports</li><li>Expanded permissions & access control</li><li>School-wide messaging</li><li>Timetable management</li><li>Fee reminders & notifications</li></ul></div>
+    <div class="dash"><span>👨‍👩‍👧</span><b>PARENT DASHBOARD</b><ul><li>Parent account & login</li><li>See child progress</li><li>Fee reminders</li><li>Message teacher</li><li>School announcements</li><li>Class group communication</li></ul></div>
+    <div class="dash"><span>👩‍🏫</span><b>TEACHER DASHBOARD</b><ul><li>Teacher account & login</li><li>Online assignment distribution</li><li>Homework & assessment management</li><li>Examination & result management</li><li>Report card generation</li><li>Message parents</li></ul></div>
+    <div class="dash"><span>🎓</span><b>STUDENT DASHBOARD</b><ul><li>Student account & login</li><li>View assignments & homework</li><li>View results & report card</li><li>View timetable</li><li>School messaging</li></ul></div>
+  </div>
+  <p style="margin-top:12px"><b>Best for:</b> Schools that want better organisation, communication, and academic administration.</p>
+  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20B%20-%20%24160%20for%20my%20school" target="_blank">💬 I Want Plan B - $160 - WhatsApp Now</a></div>
+</div>
+
+<!-- PLAN C -->
+<div id="planc" class="wrap hidden">
+  <div class="card"><span class="tag gold">AI POWERED</span><h2 style="margin-top:10px">PLAN C – $240</h2><div class="price">$240</div><p><b>Intelligent School Management with AI Assistance</b><br>Plan C includes everything in Plans A and B, with additional automation and AI-powered tools to reduce administrative work and improve school operations.</p>
+  <h3>👀 See Exactly What Is Inside Plan C:</h3>
+  <div class="dash-grid">
+    <div class="dash admin"><span>🤖</span><b>ADMIN DASHBOARD + AI</b><ul><li>Everything in Plan A + B</li><li>AI school assistant for admin</li><li>Automated announcements</li><li>Intelligent performance reports</li><li>Advanced role & permission</li><li>Advanced analytics</li><li>Custom departments & sections</li></ul></div>
+    <div class="dash"><span>👨‍👩‍👧</span><b>PARENT DASHBOARD + AI</b><ul><li>Everything in Plan B</li><li>Parent monitoring & control</li><li>Student performance tracking</li><li>AI performance summary</li></ul></div>
+    <div class="dash"><span>👩‍🏫</span><b>TEACHER DASHBOARD + AI</b><ul><li>Everything in Plan B</li><li>AI help to prepare lessons</li><li>AI-assisted exam creation</li><li>AI-assisted marking & feedback</li><li>Digital learning resources</li></ul></div>
+    <div class="dash"><span>🎓</span><b>STUDENT DASHBOARD + AI</b><ul><li>Everything in Plan B</li><li>AI-powered learning assistance</li><li>Performance tracking</li><li>Digital learning resources</li><li>Custom documents & templates</li></ul></div>
+  </div>
+  <p style="margin-top:12px"><b>Best for:</b> Schools that want to use AI to improve teaching, learning, administration, and communication.</p>
+  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20C%20-%20%24240%20for%20my%20school" target="_blank">💬 I Want Plan C - $240 - WhatsApp Now</a></div>
+</div>
+
+<!-- PLAN D -->
+<div id="pland" class="wrap hidden">
+  <div class="card"><span class="tag purple">COMPLETE ECOSYSTEM</span><h2 style="margin-top:10px">PLAN D – $320</h2><div class="price">$320</div><p><b>Complete Smart School Ecosystem</b><br>Plan D is the highest package. It includes everything in Plans A, B, and C, with additional advanced features for schools that want a more comprehensive digital environment.</p>
+  <h3>👀 See Exactly What Is Inside Plan D:</h3>
+  <div class="dash-grid">
+    <div class="dash admin"><span>👑</span><b>ADMIN DASHBOARD - Ultimate</b><ul><li>Everything in A + B + C</li><li>Advanced AI management assistant</li><li>Custom AI agents per department</li><li>Custom workflows</li><li>Advanced analytics & reporting</li><li>Advanced admin controls</li><li>Priority technical support</li><li>Integration with third-party services</li></ul></div>
+    <div class="dash"><span>👨‍👩‍👧</span><b>PARENT DASHBOARD - Advanced</b><ul><li>Everything in Plan C</li><li>Advanced monitoring tools</li><li>Advanced communication</li><li>School marketplace access</li></ul></div>
+    <div class="dash"><span>👩‍🏫</span><b>TEACHER DASHBOARD - Advanced</b><ul><li>Everything in Plan C</li><li>Digital library access</li><li>Online learning & exam support</li><li>Custom textbooks & workbooks</li><li>Inter-school competitions</li></ul></div>
+    <div class="dash"><span>🎓</span><b>STUDENT DASHBOARD - Advanced</b><ul><li>Everything in Plan C</li><li>Digital library</li><li>Online learning & exams</li><li>Custom textbooks & workbooks</li><li>Inter-school competitions</li></ul></div>
+  </div>
+  <p style="margin-top:12px"><b>Best for:</b> Schools looking for a comprehensive, AI-powered digital management system.</p>
+  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20want%20Plan%20D%20-%20%24320%20Complete%20Ecosystem%20for%20my%20school" target="_blank">💬 I Want Plan D - $320 - WhatsApp Now</a></div>
+</div>
+
+<!-- COMPARE -->
+<div id="compare" class="wrap hidden">
+  <div class="card"><h2>📊 Plan Comparison</h2>
+  <table>
+    <tr><th>Features</th><th>Free</th><th>A $80</th><th>B $160</th><th>C $240</th><th>D $320</th></tr>
+    <tr><td>School Website</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Mobile-Friendly</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>WhatsApp Button</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Backend & Database</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Admin Dashboard</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
+    <tr><td>Student Records</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Teacher Records</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Attendance</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
+    <tr><td>Parent Accounts</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Student Accounts</td><td>No</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td></tr>
+    <tr><td>Exam & Results</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
+    <tr><td>Parent Communication</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
+    <tr><td>AI Assistance</td><td>No</td><td>Basic</td><td>Basic</td><td>Advanced</td><td>Advanced</td></tr>
+    <tr><td>Academic Analytics</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
+    <tr><td>Parent Monitoring</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Advanced</td></tr>
+    <tr><td>Digital Learning Resources</td><td>No</td><td>Basic</td><td>Basic</td><td>Advanced</td><td>Advanced</td></tr>
+    <tr><td>Custom Textbooks / Workbooks</td><td>No</td><td>Up to 10</td><td>Up to 30</td><td>Unlimited</td><td>Unlimited</td></tr>
+    <tr><td>Custom AI Agents</td><td>No</td><td>Basic</td><td>Basic</td><td>Advanced</td><td>Advanced</td></tr>
+    <tr><td>Advanced Customisation</td><td>No</td><td>Basic</td><td>Advanced</td><td>Advanced</td><td>Extensive</td></tr>
+  </table>
+  <h3 style="margin-top:16px">Pricing Summary</h3>
+  <p>Free Website - $0<br>Plan A - $80<br>Plan B - $160<br>Plan C - $240<br>Plan D - $320</p>
+  <p style="font-size:12px;color:#666;margin-top:8px">Prices are proposed package prices. Billing period, hosting limits, AI usage allowances, domain charges, taxes, and third-party service costs will be stated in the final quotation.</p>
+  <a class="wa-btn" href="https://wa.me/2348166560012?text=Hello%2C%20I%20have%20seen%20the%20comparison%2C%20I%20want%20to%20choose%20a%20plan%20for%20my%20school" target="_blank">💬 Ask About Any Plan - WhatsApp</a></div>
+</div>
+
+<div class="footer"><b>Target Ventures Interbiz</b><br>Empowering Schools Through Technology.<br>Let's Build the Future of Your School.<br><br><a href="https://wa.me/2348166560012" target="_blank" style="color:#ffcc00">💬 WhatsApp: +234 816 656 0012</a></div>
+<a class="wa" href="https://wa.me/2348166560012?text=Hello%20Target%20Ventures%20Interbiz%2C%20I%20want%20a%20school%20website" target="_blank">💬 WhatsApp Us</a>
+
+<script>
+function toggleMenu(){ document.getElementById('dropdown').classList.toggle('show'); }
+function showPlan(id, btn){
+  ['home','free','plana','planb','planc','pland','compare'].forEach(function(x){
+    var el=document.getElementById(x); if(el) el.classList.add('hidden');
+  });
+  document.getElementById(id).classList.remove('hidden');
+  document.getElementById('dropdown').classList.remove('show');
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(btn){ document.querySelectorAll('.dropdown button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); }
+  // If home, show home, else hide home wrapper handling
+  if(id==='home'){ document.getElementById('home').classList.remove('hidden'); }
+}
+</script>
+</body>
+                                                                                                                           </html>
